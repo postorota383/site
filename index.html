@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
@@ -58,13 +59,48 @@ h3{font-size:21px;font-weight:800}
 @media(max-width:900px){.top nav{display:none}.top .cadbtn{display:inline-flex}.top .wrap{gap:10px}}
 @media(max-width:560px){.b-radio .rtx{display:none}.b-radio{padding:0 12px}}
 @media(max-width:440px){.brand{font-size:18px;gap:7px}.brand i b{width:6px;height:20px}.top .btn{padding:0 12px;font-size:14px;min-height:40px}}
+.hamb{flex:none;width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;margin-right:-10px}
+.hamb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hamb span{display:block;width:20px;height:3px;border-radius:2px;background:currentColor;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}
+.mapa-bg{position:fixed;inset:0;background:#0008;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.mapa{position:fixed;top:0;left:0;bottom:0;width:min(86vw,340px);z-index:41;background:var(--bg);border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .28s ease;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 14px) 0 18px;overflow-y:auto;box-shadow:6px 0 30px #0004}
+body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events:auto}
+.mapa .mh{display:flex;align-items:center;justify-content:space-between;padding:0 18px 12px;border-bottom:3px solid var(--red)}
+.mapa .mh b{font:italic 900 20px Barlow,sans-serif}
+.mapa .fx{width:44px;height:44px;border:0;background:none;color:var(--ink);font:700 30px Barlow,sans-serif;cursor:pointer;border-radius:10px}
+.mapa ol{list-style:none;margin:8px 0 0;padding:0;counter-reset:m}
+.mapa li a{display:flex;align-items:center;gap:14px;padding:13px 18px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.mapa li a::before{counter-increment:m;content:counter(m);flex:none;width:30px;height:30px;border-radius:8px;background:var(--soft);color:var(--red2);font:italic 900 16px Barlow,sans-serif;display:grid;place-items:center}
+.mapa li a:hover,.mapa li a:focus-visible{background:var(--soft);outline:none}
+.mapa li b{display:block;font-size:17px}.mapa li small{display:block;color:var(--mute);font-size:14px}
+.mapa .wa{margin:16px 18px 0;justify-content:center}
+@media(prefers-reduced-motion:reduce){.mapa,.mapa-bg{transition:none}}
 </style>
 <header class="top"><div class="wrap">
+  <button class="hamb" type="button" id="mapaBtn" aria-label="Abrir mapa do site" aria-expanded="false" aria-controls="mapa"><span></span></button>
   <a class="brand" href="#inicio"><i><b></b><b></b></i>Posto Rota 383</a>
-  <nav><a href="#precos">Preços</a><a href="#lubrificantes">Lubrificantes</a><a href="#qualidade">Qualidade</a><a href="#servicos">Serviços</a><a href="#historia">Nossa história</a><a href="#localizacao">Localização</a><a href="#cadastro">Cadastro</a><a href="#contato">Contato</a></nav>
+  <nav><a href="#precos">Preços</a><a href="#lubrificantes">Lubrificantes</a><a href="#qualidade">Qualidade</a><a href="#servicos">Serviços</a><a href="#calculadora">Calculadora</a><a href="#historia">Nossa história</a><a href="#localizacao">Localização</a><a href="#cadastro">Cadastro</a><a href="#contato">Contato</a></nav>
   <a class="btn b-line cadbtn" href="#cadastro">Cadastro</a>
   <a class="btn b-wa" href="https://wa.me/5531973328583">WhatsApp</a>
 </div></header>
+<div class="mapa-bg" id="mapaBg"></div>
+<nav class="mapa" id="mapa" aria-label="Mapa do site" inert>
+  <div class="mh"><b>Mapa do site</b><button class="fx" type="button" id="mapaFx" aria-label="Fechar mapa do site">×</button></div>
+  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#qualidade"><span><b>Qualidade</b><small>Como testamos cada carga</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#historia"><span><b>Nossa história</b><small>A construção do posto</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
+  <a class="btn b-wa wa" href="https://wa.me/5531973328583">Falar no WhatsApp</a>
+</nav>
+<script>
+{
+  const b=document.body, btn=document.getElementById('mapaBtn'), m=document.getElementById('mapa');
+  const abre=()=>{b.classList.add('mapa-on');m.inert=false;btn.setAttribute('aria-expanded','true');m.querySelector('a').focus();};
+  const fecha=()=>{b.classList.remove('mapa-on');m.inert=true;btn.setAttribute('aria-expanded','false');};
+  btn.addEventListener('click',()=>b.classList.contains('mapa-on')?fecha():abre());
+  document.getElementById('mapaFx').addEventListener('click',()=>{fecha();btn.focus();});
+  document.getElementById('mapaBg').addEventListener('click',fecha);
+  m.querySelectorAll('ol a').forEach(a=>a.addEventListener('click',fecha));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('mapa-on')){fecha();btn.focus();}});
+}
+</script>
 
 <style>
 .hero{padding-top:clamp(28px,5vw,64px);padding-bottom:0}
@@ -486,6 +522,81 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
 </div></section>
 
 <style>
+.calcw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:center}
+.calc{max-width:380px;width:100%;justify-self:center;background:#0b0c0e;border-radius:22px;padding:16px;border-top:5px solid var(--red);border-bottom:5px solid var(--blue);box-shadow:0 10px 30px #0003}
+.calc .tela{background:#15181c;border-radius:14px;padding:12px 16px;margin-bottom:14px;text-align:right;min-height:92px;display:flex;flex-direction:column;justify-content:flex-end}
+.calc .conta{color:#a7aeb7;font-size:16px;min-height:22px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.calc .res{color:#fff;font:italic 900 40px Barlow,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.1}
+.calc .teclas{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.calc button{min-height:60px;border:0;border-radius:14px;background:#262a31;color:#fff;font:800 24px Barlow,sans-serif;cursor:pointer;touch-action:manipulation}
+.calc button:active{transform:scale(.96)}
+.calc button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.calc .op{background:var(--blue);color:#fff}
+.calc .lim{background:#3a3f48;color:#ffd0d6}
+.calc .ig{background:var(--red)}
+.calc .zero{grid-column:span 2}
+@media(max-width:760px){.calcw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="calculadora"><div class="wrap calcw">
+  <div>
+    <div class="tag">Calculadora</div>
+    <h2>Faça a sua conta</h2>
+    <p class="lead">Quanto dá o tanque cheio, quantos litros cabem no seu dinheiro, a divisão da conta com o colega de viagem. Use à vontade, também pelo teclado do computador.</p>
+  </div>
+  <div class="calc" role="group" aria-label="Calculadora">
+    <div class="tela" aria-live="polite"><div class="conta" id="cConta"></div><div class="res" id="cRes">0</div></div>
+    <div class="teclas" id="cTec">
+      <button class="lim" data-k="C" aria-label="Limpar tudo">C</button>
+      <button class="lim" data-k="B" aria-label="Apagar último dígito">⌫</button>
+      <button class="op" data-k="%" aria-label="Porcentagem">%</button>
+      <button class="op" data-k="/" aria-label="Dividir">÷</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <button class="op" data-k="*" aria-label="Multiplicar">×</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button class="op" data-k="-" aria-label="Subtrair">−</button>
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button class="op" data-k="+" aria-label="Somar">+</button>
+      <button class="zero" data-k="0">0</button>
+      <button data-k="," aria-label="Vírgula">,</button>
+      <button class="ig" data-k="=" aria-label="Igual">=</button>
+    </div>
+  </div>
+</div></section>
+<script>
+{
+  const rEl=document.getElementById('cRes'), cEl=document.getElementById('cConta');
+  const sym={'+':'+','-':'−','*':'×','/':'÷'};
+  let cur='0', acc=null, op=null, fresh=false;
+  const tr=n=>Math.trunc(n*100+(n<0?-1e-7:1e-7))/100;
+  const fmt=n=>{ if(!isFinite(n)) return 'Erro'; const r=tr(n); return r.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}); };
+  const num=s=>parseFloat(s.replace(',','.'));
+  const inp=c=>{ const neg=c.startsWith('-'); const [i,d]=c.replace('-','').split(','); return (neg?'-':'')+Number(i).toLocaleString('pt-BR')+(d!==undefined?','+d:''); };
+  const show=()=>{ rEl.textContent = cur==='Erro'?'Erro':(fresh?fmt(num(cur)):inp(cur)); cEl.textContent = op? fmt(acc)+' '+sym[op] : ''; };
+  const calc=(a,b,o)=>o==='+'?a+b:o==='-'?a-b:o==='*'?a*b:b===0?NaN:a/b;
+  function press(k){
+    if(cur==='Erro' && k!=='C') { cur='0'; acc=null; op=null; }
+    if(/\d/.test(k)){ if(fresh||cur==='0'){cur=k;fresh=false;} else if(cur.replace(/\D/g,'').length<12 && !/,\d\d$/.test(cur)) cur+=k; }
+    else if(k===','){ if(fresh){cur='0,';fresh=false;} else if(!cur.includes(',')) cur+=','; }
+    else if(k==='C'){ cur='0'; acc=null; op=null; fresh=false; }
+    else if(k==='B'){ if(!fresh){ cur=cur.length>1?cur.slice(0,-1):'0'; if(cur==='-')cur='0'; } }
+    else if(k==='%'){ const v=num(cur); cur=String(op&&acc!==null&&(op==='+'||op==='-')? acc*v/100 : v/100).replace('.',','); fresh=true; }
+    else if(sym[k]){ const v=num(cur); if(op&&!fresh){ acc=calc(acc,v,op); } else if(acc===null||!op){ acc=v; } op=k; fresh=true; cur=String(acc).replace('.',','); if(!isFinite(acc)){cur='Erro';acc=null;op=null;} }
+    else if(k==='='){ if(op){ const v=num(cur); const r=calc(acc,v,op); cEl.textContent=fmt(acc)+' '+sym[op]+' '+fmt(v)+' ='; cur=isFinite(r)?String(tr(r)).replace('.',','):'Erro'; acc=null; op=null; fresh=true; rEl.textContent=isFinite(r)?fmt(r):'Erro'; return; } }
+    show();
+  }
+  document.getElementById('cTec').addEventListener('click',e=>{ const b=e.target.closest('button'); if(b) press(b.dataset.k); });
+  document.addEventListener('keydown',e=>{
+    if(e.target.closest('input,textarea,select')) return;
+    const m={'Enter':'=','=':'=','Backspace':'B','Escape':'C','Delete':'C','.':',',',':','};
+    let k=m[e.key] || (/^[\d+\-*/%]$/.test(e.key)?e.key:null);
+    if(!k) return;
+    const sec=document.getElementById('calculadora').getBoundingClientRect();
+    if(sec.bottom<0||sec.top>innerHeight) return;
+    e.preventDefault(); press(k);
+  });
+}
+</script>
+<style>
 .hist{background:var(--soft)}
 .tl{list-style:none;margin:0;padding:0 0 0 28px;position:relative;display:grid;gap:36px}
 .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:4px;background:linear-gradient(var(--red),var(--blue));border-radius:2px}
@@ -504,14 +615,14 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
   <h2>A construção do posto</h2>
   <p class="lead">Do terreno de terra vermelha ao posto na MGC-383: os registros da obra, passo a passo.</p>
   <ol class="tl">
-    <li><div><time datetime="2019-04-01">1º de abril de 2019</time><h3>Últimos detalhes para a pista</h3><p>A armação de ferro do piso da pista está toda montada sob a cobertura, com as fôrmas e as guias no lugar. A equipe finaliza os últimos detalhes antes da concretagem.</p></div><figure><img src="2019-04-01-ultimos-detalhes-pista.jpg" alt="Armação de ferro do piso da pista de abastecimento montada sob a cobertura metálica, com trabalhador ajustando a estrutura, prédio do posto à direita e eucaliptos ao fundo" loading="lazy"></figure></li>
-    <li><div><time datetime="2019-03-27">27 de março de 2019</time><h3>Preparando o piso da pista</h3><p>Debaixo da cobertura, as fôrmas de madeira e a base do piso da pista de abastecimento estão montadas, prontas para a concretagem. O prédio central já está levantado e o terreno em volta, nivelado.</p></div><figure><img src="2019-03-27-piso-da-pista.jpg" alt="Pista de abastecimento em obra sob a cobertura metálica, com fôrmas de madeira e base do piso montadas, prédio central de alvenaria ao fundo e eucaliptos no horizonte" loading="lazy"></figure></li>
-    <li><div><time datetime="2019-03-12">12 de março de 2019</time><h3>Armação da laje sobre os tanques</h3><p>A malha de ferro da laje que cobre os tanques está montada, com as bocas de visita das câmaras já posicionadas, aguardando a concretagem. Ao fundo, o prédio e a cobertura metálica.</p></div><figure><img src="2019-03-12-laje-tanques.jpg" alt="Malha de ferro da laje sobre os tanques, com as bocas circulares das câmaras, e a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
-    <li><div><time datetime="2019-02-25">25 de fevereiro de 2019</time><h3>Prédio e cobertura tomando forma</h3><p>Com a cobertura metálica montada, o prédio central fica de pé e a equipe acerta o terreno em volta das câmaras dos tanques e das bombas.</p></div><figure><img src="2019-02-25-cobertura-concluida.jpg" alt="Cobertura metálica e prédio do posto em obra, com trabalhador acertando o terreno entre as câmaras azuis dos tanques" loading="lazy"></figure></li>
-    <li><div><time datetime="2019-02-25">25 de fevereiro de 2019</time><h3>Obras no pátio</h3><p>Uma longa linha de concreto atravessa o terreno do pátio, com o prédio e a cobertura metálica já de pé ao fundo.</p></div><figure><img src="2019-02-25-patio-canaleta.jpg" alt="Linha de concreto atravessando o terreno de terra vermelha do pátio, com a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
-    <li><div><time datetime="2019-02-12">12 de fevereiro de 2019</time><h3>Cobertura e prédio de pé</h3><p>A cobertura metálica e o prédio já estão levantados, enquanto as câmaras dos tanques e as tubulações das bombas são instaladas no chão.</p></div><figure><img src="2019-02-12-cobertura-e-tanques.jpg" alt="Cobertura metálica e prédio do posto em obra, com câmaras azuis dos tanques e tubulações no terreno" loading="lazy"></figure></li>
-    <li><div><time>2019 · data a confirmar</time><h3>Tanques instalados</h3><p>Os tanques de combustível são colocados na vala, antes de serem cobertos.</p></div><figure><img src="2019-tanques-instalados.jpg" alt="Três tanques de combustível azuis instalados na vala durante a obra do posto" loading="lazy"></figure></li>
-    <li><div><time datetime="2019-01-16">16 de janeiro de 2019</time><h3>Canaletas de drenagem</h3><p>Início das obras das canaletas para a drenagem do terreno.</p></div><figure><img src="2019-01-16-canaletas-drenagem.jpg" alt="Vala aberta no terreno para as canaletas de drenagem" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-04-01">1º de abril de 2019</time><h3>Últimos detalhes para a pista</h3><p>A armação de ferro do piso da pista está toda montada sob a cobertura, com as fôrmas e as guias no lugar. A equipe finaliza os últimos detalhes antes da concretagem.</p></div><figure><img width="600" height="571" src="2019-04-01-ultimos-detalhes-pista.jpg" alt="Armação de ferro do piso da pista de abastecimento montada sob a cobertura metálica, com trabalhador ajustando a estrutura, prédio do posto à direita e eucaliptos ao fundo" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-03-27">27 de março de 2019</time><h3>Preparando o piso da pista</h3><p>Debaixo da cobertura, as fôrmas de madeira e a base do piso da pista de abastecimento estão montadas, prontas para a concretagem. O prédio central já está levantado e o terreno em volta, nivelado.</p></div><figure><img width="720" height="337" src="2019-03-27-piso-da-pista.jpg" alt="Pista de abastecimento em obra sob a cobertura metálica, com fôrmas de madeira e base do piso montadas, prédio central de alvenaria ao fundo e eucaliptos no horizonte" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-03-12">12 de março de 2019</time><h3>Armação da laje sobre os tanques</h3><p>A malha de ferro da laje que cobre os tanques está montada, com as bocas de visita das câmaras já posicionadas, aguardando a concretagem. Ao fundo, o prédio e a cobertura metálica.</p></div><figure><img width="720" height="416" src="2019-03-12-laje-tanques.jpg" alt="Malha de ferro da laje sobre os tanques, com as bocas circulares das câmaras, e a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-02-25">25 de fevereiro de 2019</time><h3>Prédio e cobertura tomando forma</h3><p>Com a cobertura metálica montada, o prédio central fica de pé e a equipe acerta o terreno em volta das câmaras dos tanques e das bombas.</p></div><figure><img width="720" height="397" src="2019-02-25-cobertura-concluida.jpg" alt="Cobertura metálica e prédio do posto em obra, com trabalhador acertando o terreno entre as câmaras azuis dos tanques" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-02-25">25 de fevereiro de 2019</time><h3>Obras no pátio</h3><p>Uma longa linha de concreto atravessa o terreno do pátio, com o prédio e a cobertura metálica já de pé ao fundo.</p></div><figure><img width="720" height="675" src="2019-02-25-patio-canaleta.jpg" alt="Linha de concreto atravessando o terreno de terra vermelha do pátio, com a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-02-12">12 de fevereiro de 2019</time><h3>Cobertura e prédio de pé</h3><p>A cobertura metálica e o prédio já estão levantados, enquanto as câmaras dos tanques e as tubulações das bombas são instaladas no chão.</p></div><figure><img width="720" height="400" src="2019-02-12-cobertura-e-tanques.jpg" alt="Cobertura metálica e prédio do posto em obra, com câmaras azuis dos tanques e tubulações no terreno" loading="lazy"></figure></li>
+    <li><div><time>2019 · data a confirmar</time><h3>Tanques instalados</h3><p>Os tanques de combustível são colocados na vala, antes de serem cobertos.</p></div><figure><img width="720" height="402" src="2019-tanques-instalados.jpg" alt="Três tanques de combustível azuis instalados na vala durante a obra do posto" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-01-16">16 de janeiro de 2019</time><h3>Canaletas de drenagem</h3><p>Início das obras das canaletas para a drenagem do terreno.</p></div><figure><img width="720" height="285" src="2019-01-16-canaletas-drenagem.jpg" alt="Vala aberta no terreno para as canaletas de drenagem" loading="lazy"></figure></li>
   </ol>
   <p class="more">Mais fotos da obra em breve.</p>
 </div></section>
@@ -697,4 +808,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   });
 }
 </script>
+</body></html>
 </body></html>
