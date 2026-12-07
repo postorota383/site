@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Posto Rota 383</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  confiante e direto, posto de estrada falando com motoristas e caminhoneiros
+   IDEA   a testeira do posto: faixa vermelha e azul da bandeira ALE sobre o branco
+   PICTURE cena ilustrada do posto na MGC-383 com testeira, bombas e carreta
+   COLOUR branco, vermelho ALE #E3001B, azul ALE #009FE3, preto
+   TYPE   Barlow 800/900 itálico nos títulos (movimento), Barlow no texto
+   LAYOUT laptop: título e botões à esquerda, cena à direita; celular: título, cena, botões */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1013);--soft:light-dark(#f4f6f8,#171a1f);--ink:light-dark(#0b0c0e,#f2f4f6);--mute:light-dark(#5a6068,#a7aeb7);--line:light-dark(#e3e6ea,#2a2f36);--red:#E3001B;--red2:light-dark(#c40017,#ff3048);--blue:#009FE3;--blue2:light-dark(#007fb6,#3dbcf2);--card:light-dark(#ffffff,#15181c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
+h2{font:italic 900 clamp(32px,4.4vw,48px)/1.02 Barlow,sans-serif;letter-spacing:-.01em;margin-bottom:12px}
+h3{font-size:21px;font-weight:800}
+.lead{color:var(--mute);max-width:60ch;margin:0 0 32px;font-size:18px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--red2);margin-bottom:10px}
+.tag::before{content:"";width:22px;height:4px;background:var(--red);transform:skewX(-20deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;font:700 17px Barlow,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.b-red{background:var(--red);color:#fff}
+.b-blue{background:var(--blue);color:#fff}
+.b-line{background:var(--card);border-color:var(--line);color:var(--ink)}
+.b-wa{background:#1fae5b;color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;gap:26px;padding-block:12px;padding-left:max(5vw,16px);padding-right:max(5vw,16px);max-width:calc(1200px + 10vw)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font:italic 900 22px Barlow,sans-serif;white-space:nowrap}
+.brand i{display:flex;gap:3px}.brand i b{width:7px;height:24px;transform:skewX(-18deg)}
+.brand i b:first-child{background:var(--red)}.brand i b:last-child{background:var(--blue)}
+.top nav{display:flex;gap:22px}
+.top nav a{text-decoration:none;font-weight:600;font-size:16px;color:var(--mute)}
+.top nav a:hover{color:var(--ink)}
+.top .btn{min-height:42px;padding:0 16px;font-size:15px}
+.top .cadbtn{display:none}
+.b-radio{background:#0b0c0e;color:#fff;border-color:#0b0c0e}
+:root[data-theme=dark] .b-radio{background:#2a2f36;border-color:#3a4048}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .b-radio{background:#2a2f36;border-color:#3a4048}}
+.b-radio svg{width:20px;height:20px}
+.b-radio .live{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none;animation:pisca 1.6s ease-in-out infinite}
+@keyframes pisca{50%{opacity:.25}}
+@media(max-width:900px){.top nav{display:none}.top .cadbtn{display:inline-flex}.top .wrap{gap:10px}}
+@media(max-width:560px){.b-radio .rtx{display:none}.b-radio{padding:0 12px}}
+@media(max-width:440px){.brand{font-size:18px;gap:7px}.brand i b{width:6px;height:20px}.top .btn{padding:0 12px;font-size:14px;min-height:40px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio"><i><b></b><b></b></i>Posto Rota 383</a>
+  <nav><a href="#precos">Preços</a><a href="#lubrificantes">Lubrificantes</a><a href="#qualidade">Qualidade</a><a href="#servicos">Serviços</a><a href="#historia">Nossa história</a><a href="#localizacao">Localização</a><a href="#cadastro">Cadastro</a><a href="#contato">Contato</a></nav>
+  <a class="btn b-line cadbtn" href="#cadastro">Cadastro</a>
+  <a class="btn b-wa" href="https://wa.me/5531973328583">WhatsApp</a>
+</div></header>
+
+<style>
+.hero{padding-top:clamp(28px,5vw,64px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{font:italic 900 clamp(46px,6.4vw,82px)/.95 Barlow,sans-serif;letter-spacing:-.02em;margin:6px 0 14px}
+.hero h1 span{color:var(--red)}
+.hero p.sub{font-size:clamp(18px,1.8vw,21px);color:var(--mute);margin:0 0 22px;max-width:34ch}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:var(--soft);font-weight:700;margin-bottom:24px}
+.dot{width:11px;height:11px;border-radius:50%;background:#1fae5b;box-shadow:0 0 0 5px color-mix(in srgb,#1fae5b 22%,transparent)}
+.dot.off{background:var(--red);box-shadow:0 0 0 5px color-mix(in srgb,var(--red) 22%,transparent)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.rhint{margin:-10px 0 22px;font-size:15px;color:var(--mute);max-width:44ch}
+.rhint a{color:var(--blue2);font-weight:700}
+.scene{position:relative;aspect-ratio:4/3;border-radius:24px 24px 0 0;overflow:hidden;background:#050504}
+.scene svg{display:none}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block}
+.truck{animation:drive 16s linear infinite}
+@keyframes drive{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
+.facts{background:var(--ink);color:var(--bg);padding-block:22px}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.facts div{display:flex;flex-direction:column;border-left:3px solid var(--red);padding-left:14px}
+.facts div:nth-child(even){border-color:var(--blue)}
+.facts b{font:italic 800 22px Barlow,sans-serif;white-space:nowrap}
+.facts span{font-size:15px;opacity:.75}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.scene{order:2}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cta .btn{flex:1 1 100%}}
+</style>
+<section class="band hero" id="inicio"><div class="wrap">
+  <div>
+    <div class="tag">MGC-383 · km 18 · São Brás do Suaçuí, MG</div>
+    <h1>Posto <span>Rota 383</span></h1>
+    <p class="sub">Combustível testado a cada carga, preço justo e banho para caminhoneiro. Bandeira ALE.</p>
+    <div class="status"><span class="dot" id="dot"></span><span id="stat">Aberto agora</span></div>
+    <div class="cta">
+      <a class="btn b-wa" href="https://wa.me/5531973328583"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7a11 11 0 0 1-4.5-4c-.3-.5-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>Chamar no WhatsApp</a>
+      <a class="btn b-red" href="https://www.google.com/maps/dir/?api=1&destination=-20.6030678,-43.9484674"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Como chegar</a>
+      <a class="btn b-blue" href="https://waze.com/ul?ll=-20.6030678,-43.9484674&navigate=yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11l18-8-8 18-2-8z"/></svg>Rota no Waze</a>
+    </div>
+  </div>
+  <div class="scene">
+    <img src="hero.jpg" alt="Posto Rota 383 ao pôr do sol, com a cobertura da bandeira ALE acesa" width="1080" height="1122">
+    <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMax slice">
+      <circle cx="540" cy="80" r="34" fill="#ffd34d"/>
+      <path d="M0 290 Q140 220 300 262 T640 236 V360 H0Z" fill="#a9d9a0"/>
+      <path d="M0 320 Q170 268 360 300 T640 284 V360 H0Z" fill="#86c27c"/>
+      <rect y="350" width="640" height="130" fill="#e9edf0"/>
+      <rect x="70" y="150" width="440" height="40" rx="6" fill="#ffffff"/>
+      <rect x="70" y="150" width="440" height="20" rx="6" fill="#E3001B"/>
+      <rect x="70" y="166" width="440" height="6" fill="#E3001B"/>
+      <rect x="70" y="182" width="440" height="8" fill="#009FE3"/>
+      <text x="290" y="166" text-anchor="middle" font-family="Barlow" font-style="italic" font-weight="900" font-size="16" fill="#fff">POSTO ROTA 383</text>
+      <rect x="70" y="190" width="440" height="10" fill="#00000014"/>
+      <rect x="112" y="190" width="14" height="162" fill="#cfd5da"/><rect x="454" y="190" width="14" height="162" fill="#cfd5da"/>
+      <g id="pp"><rect width="46" height="86" rx="7" fill="#ffffff"/><rect width="46" height="20" rx="7" fill="#009FE3"/><rect x="8" y="30" width="30" height="18" rx="3" fill="#0b0c0e"/><rect x="8" y="56" width="30" height="5" rx="2" fill="#E3001B"/><rect x="46" y="34" width="6" height="34" fill="#0b0c0e"/></g>
+      <use href="#pp" x="200" y="266"/><use href="#pp" x="330" y="266"/>
+      <rect x="180" y="350" width="230" height="8" fill="#c2c9cf"/>
+      <g transform="translate(560 220)"><rect x="-6" y="0" width="12" height="132" fill="#cfd5da"/><rect x="-40" y="-60" width="80" height="80" rx="10" fill="#ffffff" stroke="#0b0c0e" stroke-width="3"/><rect x="-40" y="-60" width="80" height="22" rx="10" fill="#E3001B"/><text y="-44" text-anchor="middle" font-family="Barlow" font-weight="800" font-size="12" fill="#fff">PREÇO</text><text y="-14" text-anchor="middle" font-family="Barlow" font-style="italic" font-weight="900" font-size="20" fill="#0b0c0e">ALE</text><text y="8" text-anchor="middle" font-family="Barlow" font-weight="700" font-size="11" fill="#5a6068">5h às 24h</text></g>
+      <rect y="396" width="640" height="84" fill="#2b3035"/>
+      <g fill="#ffffff"><rect x="10" y="434" width="50" height="5"/><rect x="120" y="434" width="50" height="5"/><rect x="230" y="434" width="50" height="5"/><rect x="340" y="434" width="50" height="5"/><rect x="450" y="434" width="50" height="5"/><rect x="560" y="434" width="50" height="5"/></g>
+      <g class="truck"><rect x="0" y="388" width="160" height="50" rx="4" fill="#ffffff"/><rect x="0" y="420" width="160" height="6" fill="#009FE3"/><rect x="162" y="400" width="52" height="38" rx="6" fill="#E3001B"/><rect x="186" y="406" width="22" height="13" fill="#bfe7f8"/><circle cx="30" cy="442" r="11" fill="#111"/><circle cx="58" cy="442" r="11" fill="#111"/><circle cx="190" cy="442" r="11" fill="#111"/></g>
+      <g transform="translate(28 300)"><rect x="17" y="40" width="8" height="52" fill="#cfd5da"/><rect width="42" height="50" rx="5" fill="#fff" stroke="#0b0c0e" stroke-width="3"/><text x="21" y="20" text-anchor="middle" font-family="Barlow" font-weight="800" font-size="11" fill="#0b0c0e">KM</text><text x="21" y="42" text-anchor="middle" font-family="Barlow" font-weight="900" font-size="20" fill="#0b0c0e">18</text></g>
+    </svg>
+  </div>
+</div></section>
+<div class="band facts"><div class="wrap">
+  <div><b>5h às 24h</b><span>todos os dias e feriados</span></div>
+  <div><b>MGC-383 km 18</b><span>São Brás do Suaçuí, MG</span></div>
+  <div><b>Banho grátis</b><span>para caminhoneiro que abastece</span></div>
+  <div><b>Bandeira ALE</b><span>combustível testado a cada carga</span></div>
+</div></div>
+
+<style>
+.pay{display:flex;flex-wrap:wrap;gap:10px;margin:-12px 0 28px}
+.pay button{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 16px Barlow,sans-serif;cursor:pointer;transition:background .15s,border-color .15s}
+.pay button:hover{border-color:var(--blue)}
+.pay button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.pay button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.pay-hint{color:var(--mute);font-size:15px;margin:-14px 0 24px}
+@media(max-width:600px){.pay button{flex:1 1 calc(50% - 10px);justify-content:center}}
+.prices{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5em,1fr));gap:16px}
+.pc{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px 18px;overflow:hidden}
+.pc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--c)}
+.pc h3{font-size:19px}
+.pc small{color:var(--mute);font-size:14px}
+.pc .v{font:italic 900 40px/1 Barlow,sans-serif;margin:14px 0 2px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pc .v em{font-size:18px;font-style:normal;font-weight:700;margin-right:4px}
+.pc .k{font-size:14px;color:var(--blue2);font-weight:700}
+.pc .cr{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:15px;color:var(--mute)}
+.pc .cr b{color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ticker{position:relative;overflow:hidden;margin:0 0 22px;border-radius:12px;background:#0b0c0e;border-top:3px solid var(--red);border-bottom:3px solid var(--blue)}
+.ticker::before,.ticker::after{content:"";position:absolute;top:0;bottom:0;width:28px;z-index:1;pointer-events:none}
+.ticker::before{left:0;background:linear-gradient(90deg,#0b0c0e,transparent)}
+.ticker::after{right:0;background:linear-gradient(270deg,#0b0c0e,transparent)}
+.trk{display:flex;width:max-content;animation:corre var(--dur,40s) linear infinite}
+.ticker:hover .trk,.ticker:active .trk{animation-play-state:paused}
+.trk>div{display:flex;align-items:center;gap:14px;padding:9px 14px 9px 0}
+.ti{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:5px 14px;border-radius:8px;font:italic 800 16px/1.2 Barlow,sans-serif;color:#fff;text-decoration:none}
+.ti strong{background:#FFD400;color:#0b0c0e;padding:1px 8px;border-radius:5px;font-weight:900}
+.ti.t-ene{background:#E3001B}.ti.t-eta{background:#1fae5b}.ti.t-gas{background:#c40017}.ti.t-e32{background:#009FE3}
+.ticker .sep{color:#FFD400;font-size:14px}
+@keyframes corre{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker{overflow-x:auto}}
+.flex{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:center;margin:0 0 22px;padding:20px 24px;border-radius:18px;background:var(--fc,#1fae5b);color:#fff;box-shadow:0 8px 24px color-mix(in srgb,var(--fc,#1fae5b) 30%,transparent)}
+.flex .pct{grid-row:span 2;font:italic 900 clamp(44px,6vw,64px)/1 Barlow,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.flex .pct small{display:block;font:700 13px Barlow,sans-serif;font-style:normal;opacity:.9;margin-top:4px;letter-spacing:.02em}
+.flex b{font:italic 900 clamp(22px,2.6vw,30px)/1.1 Barlow,sans-serif}
+.flex p{margin:0;font-size:16px;opacity:.95}
+.flex p strong{white-space:nowrap}
+@media(max-width:520px){.flex{grid-template-columns:minmax(0,1fr)}.flex .pct{grid-row:auto}}
+.note{margin-top:18px;color:var(--mute);font-size:15px}
+.note b{color:var(--ink)}
+</style>
+<section class="band" id="precos"><div class="wrap">
+  <div class="tag">Preços</div>
+  <h2>Preço do litro hoje</h2>
+  <p class="lead">No Pix, no débito ou no dinheiro o preço é o mesmo, e é o menor. No cartão de crédito o valor é diferente por causa das taxas da operadora.</p>
+  <div class="pay" role="group" aria-label="Forma de pagamento"><button type="button" data-m="pix" aria-pressed="true">Pix</button><button type="button" data-m="debito" aria-pressed="false">Débito</button><button type="button" data-m="dinheiro" aria-pressed="false">Dinheiro</button><button type="button" data-m="credito" aria-pressed="false">Crédito</button></div>
+  <p class="pay-hint">Toque na forma de pagamento para ver o preço de todos os combustíveis.</p>
+  <div class="ticker" id="promo" hidden role="marquee" aria-label="Avisos do posto"><div class="trk" id="trk"></div></div>
+  <div class="flex" id="flex" aria-live="polite"></div>
+  <div class="prices" id="prices"></div>
+  <p class="note"><b id="upd">Preços em atualização.</b> Confirme no painel do posto ou pelo WhatsApp (31) 97332-8583. Também vendemos <a href="#lubrificantes">lubrificantes</a>.</p>
+</div></section>
+
+<style>
+.lub{background:var(--soft)}
+.srch{position:relative;max-width:620px;margin-bottom:14px}
+.srch input{width:100%;min-height:58px;padding:0 52px 0 52px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:500 18px Barlow,sans-serif;-webkit-appearance:none;appearance:none}
+.srch input:focus{outline:none;border-color:var(--blue)}
+.srch input::-webkit-search-cancel-button{display:none}
+.srch>svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:var(--mute);pointer-events:none}
+.srch .x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;background:none;color:var(--mute);font:700 24px Barlow,sans-serif;cursor:pointer;border-radius:10px}
+.srch .x:focus-visible{outline:3px solid var(--blue)}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;margin-bottom:10px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cats button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Barlow,sans-serif;cursor:pointer;white-space:nowrap}
+.cats button:hover{border-color:var(--blue)}
+.cats button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.cats button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.cnt{color:var(--mute);font-size:15px;margin:0 0 6px}
+.lgrp{margin-top:22px}
+.lgrp h3{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.lgrp h3 i{width:10px;height:22px;border-radius:3px;transform:skewX(-14deg);background:var(--c)}
+.lrows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:8px}
+.lr{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.lr b{font-weight:700;font-size:17px;line-height:1.25}
+.lr small{display:block;color:var(--mute);font-size:14px}
+.lr .p{font:italic 900 24px Barlow,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lr .p em{font-size:14px;font-style:normal;font-weight:700;margin-right:3px}
+.lfotos{position:relative;overflow:hidden;margin:0 -4px 26px;padding:2px 4px 10px;touch-action:pan-y}
+.ltrk{display:flex;gap:14px;will-change:transform}
+.lfotos figure{flex:none;width:min(80vw,340px);aspect-ratio:4/3;margin:0;position:relative;border-radius:18px;overflow:hidden;background:#050504}
+.lfotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lfotos figcaption{position:absolute;left:12px;bottom:12px;padding:5px 12px;border-radius:999px;background:#000000a0;color:#fff;font-weight:700;font-size:15px}
+.empty{margin-top:18px;padding:22px;border:2px dashed var(--line);border-radius:14px;color:var(--mute)}
+.empty a{color:var(--blue2);font-weight:700}
+</style>
+<section class="band lub" id="lubrificantes"><div class="wrap">
+  <div class="tag">Lubrificantes</div>
+  <h2>Óleos e fluidos: ache o seu</h2>
+  <p class="lead">Digite a marca, a viscosidade ou para que serve, como <b>Mobil</b>, <b>5W30</b>, <b>moto</b> ou <b>radiador</b>, e veja o preço na hora.</p>
+  <div class="lfotos" id="lfotos" aria-label="Fotos de lubrificantes vendidos no posto"><div class="ltrk" id="ltrk">
+    <figure><img src="lub-lubrax.jpg" alt="Dois frascos de 1 litro de Lubrax 15W-40 para motores a diesel: Extra Turbo e Top Turbo" loading="lazy"><figcaption>Lubrax 15W-40 · Diesel</figcaption></figure>
+    <figure><img src="lub-elaion-ypf.jpg" alt="Três frascos YPF Elaion: F50J 5W-30, F50 5W-40 e F30 15W-40" loading="lazy"><figcaption>YPF Elaion</figcaption></figure>
+    <figure><img src="lub-mobil-supermoto.jpg" alt="Frasco de 1 litro de Mobil Super Moto 20W-50 4T mineral" loading="lazy" style="object-position:50% 45%"><figcaption>Mobil Super Moto · 20W-50</figcaption></figure>
+    <figure><img src="lub-fta.jpg" alt="Frasco de 1 litro do fluido Uni FTA Ingrax, Tipo A Sufixo A" loading="lazy"><figcaption>Fluido FTA Uni · Ingrax</figcaption></figure>
+    <figure><img src="lub-motul-5100.jpg" alt="Frasco de 1 litro de Motul 5100 4T 15W-50 para motos" loading="lazy" style="object-position:50% 40%"><figcaption>Motul 5100 4T · 15W-50</figcaption></figure>
+  </div></div>
+  <script>
+  // Carrossel: corre da direita para a esquerda, para um instante em cada foto e continua.
+  (function(){
+    var box=document.getElementById('lfotos'), trk=document.getElementById('ltrk');
+    if(!box||!trk) return;
+    var orig=[].slice.call(trk.children), n=orig.length;
+    orig.forEach(function(f){var c=f.cloneNode(true);c.setAttribute('aria-hidden','true');trk.appendChild(c);});
+    var MOVE=1400, STOP=900, i=0, busy=false, hold=false;
+    function step(){return trk.children[1].offsetLeft-trk.children[0].offsetLeft;}
+    function go(){
+      if(hold||busy) return;
+      busy=true; i++;
+      trk.style.transition='transform '+MOVE+'ms ease-in-out';
+      trk.style.transform='translateX('+(-i*step())+'px)';
+    }
+    trk.addEventListener('transitionend',function(){
+      if(i>=n){i=0;trk.style.transition='none';trk.style.transform='translateX(0)';void trk.offsetWidth;}
+      busy=false;
+    });
+    var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(red){box.style.overflowX='auto';[].slice.call(trk.children,n).forEach(function(c){c.remove();});return;}
+    setInterval(go, MOVE+STOP);
+    box.addEventListener('mouseenter',function(){hold=true;});
+    box.addEventListener('mouseleave',function(){hold=false;});
+    box.addEventListener('touchstart',function(){hold=true;},{passive:true});
+    box.addEventListener('touchend',function(){setTimeout(function(){hold=false;},1500);},{passive:true});
+    window.addEventListener('resize',function(){trk.style.transition='none';trk.style.transform='translateX('+(-i*step())+'px)';});
+  })();
+  </script>
+  <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="lq" placeholder="Buscar produto…" aria-label="Buscar lubrificante pelo nome" autocomplete="off"><button type="button" class="x" id="lx" aria-label="Limpar busca" hidden>×</button></div>
+  <div class="cats" id="lcats" role="group" aria-label="Categoria"></div>
+  <p class="cnt" id="lcnt" aria-live="polite"></p>
+  <div id="llist"></div>
+  <p class="note"><b>Tabela atualizada em 06/12/2026.</b> Preço por unidade. Confirme no balcão ou pelo WhatsApp (31) 97332-8583.</p>
+</div></section>
+<script>
+{
+  // Tabela de lubrificantes. Para atualizar um preço, troque o número em p.
+  const cats = [
+    {id:"carro", t:"Óleo para carro", c:"#E3001B"},
+    {id:"moto", t:"Óleo para moto", c:"#009FE3"},
+    {id:"diesel", t:"Linha diesel", c:"#f5b800"},
+    {id:"cambio", t:"Câmbio e transmissão", c:"#8a1020"},
+    {id:"outros", t:"Radiador, freio e outros", c:"#1fae5b"}
+  ];
+  const L = [
+    {n:"Lubrax 15W40", d:"1 litro", c:"carro", p:50},
+    {n:"Lubrax 20W50", d:"1 litro", c:"carro", p:50},
+    {n:"Elaion 20W50", d:"1 litro", c:"carro", p:50},
+    {n:"Elaion 10W40", d:"1 litro", c:"carro", p:50},
+    {n:"Elaion 5W30", d:"1 litro", c:"carro", p:50},
+    {n:"Mobil 15W40", d:"1 litro", c:"carro", p:60},
+    {n:"Mobil 10W40", d:"1 litro", c:"carro", p:60},
+    {n:"Mobil 5W40", d:"1 litro", c:"carro", p:60},
+    {n:"Mobil 5W30", d:"1 litro", c:"carro", p:60},
+    {n:"Castrol 5W40", d:"1 litro", c:"carro", p:60},
+    {n:"Castrol 5W30", d:"1 litro", c:"carro", p:60},
+    {n:"Selenia 15W40", d:"1 litro", c:"carro", p:50},
+    {n:"Selenia 5W40", d:"1 litro", c:"carro", p:50},
+    {n:"Petronas 20W50", d:"1 litro", c:"carro", p:50},
+    {n:"Petronas 10W40", d:"1 litro", c:"carro", p:50},
+    {n:"Petrobras 5W30", d:"1 litro", c:"carro", p:50},
+    {n:"Óleo 2T", d:"200 mL", c:"moto", p:25, k:"dois tempos"},
+    {n:"Óleo 2T", d:"500 mL", c:"moto", p:35, k:"dois tempos"},
+    {n:"Motul 5100", d:"1 litro", c:"moto", p:77, k:"4 tempos"},
+    {n:"10W30 Moto", d:"1 litro", c:"moto", p:50, k:"4 tempos"},
+    {n:"20W50 Moto", d:"1 litro", c:"moto", p:50, k:"4 tempos"},
+    {n:"Lubrax 15W40 Turbo", d:"1 litro", c:"diesel", p:60, k:"caminhao"},
+    {n:"Top Turbo 15W40 Essencial", d:"1 litro", c:"diesel", p:60, k:"caminhao"},
+    {n:"Top Turbo 15W40 Essencial", d:"4 litros", c:"diesel", p:210, k:"caminhao"},
+    {n:"Elaion 5W30 Diesel", d:"1 litro", c:"diesel", p:60},
+    {n:"Aditivo diesel", d:"unidade", c:"diesel", p:23},
+    {n:"GLS 90", d:"1 litro", c:"cambio", p:50, k:"engrenagem diferencial cambio"},
+    {n:"ATF / FTA", d:"1 litro", c:"cambio", p:60, k:"fluido cambio automatico transmissao direcao hidraulica uni ingrax"},
+    {n:"Paraflu concentrado", d:"unidade", c:"outros", p:30, k:"radiador arrefecimento aditivo"},
+    {n:"Paraflu pronto para uso", d:"unidade", c:"outros", p:25, k:"radiador arrefecimento aditivo"},
+    {n:"Fluido de freio DOT 3", d:"unidade", c:"outros", p:30, k:"dot3"},
+    {n:"Fluido de freio DOT 4", d:"unidade", c:"outros", p:30, k:"dot4"},
+    {n:"Água desmineralizada", d:"unidade", c:"outros", p:10, k:"radiador bateria"},
+    {n:"Desengripante", d:"unidade", c:"outros", p:20},
+    {n:"Galão vazio", d:"5 litros", c:"outros", p:22, k:"galao recipiente"}
+  ];
+  // Busca: ignora acentos e palavras como "de" e "para", entende "2 tempos" = 2T, plural e pequenos erros de digitação.
+  const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    .replace(/[-\/.,;:()]/g, " ")
+    .replace(/\b(dois|2)\s*tempos?\b/g, "2t").replace(/\b(quatro|4)\s*tempos?\b/g, "4t")
+    .replace(/\b(\d+)\s*w\s*(\d+)\b/g, "$1w$2");
+  const stop = new Set(["de","da","do","das","dos","para","pra","p","com","e","o","a","os","as","em","no","na","um","uma","pro"]);
+  const sing = w => w.length > 3 && w.endsWith("s") ? w.slice(0, -1) : w;
+  const lev = (a, b) => { const m = a.length, n = b.length; if (Math.abs(m - n) > 2) return 9; let p = Array.from({length:n+1}, (_, j) => j); for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j-1] + 1, p[j-1] + (a[i-1] === b[j-1] ? 0 : 1)); p = c; } return p[n]; };
+  const hit = (t, x) => { if (x.h.includes(t)) return true; const s = sing(t); if (x.h.includes(s)) return true; if (s.length < 4 || /\d/.test(s)) return false; const tol = s.length >= 7 ? 2 : 1; return x.w.some(w => lev(s, sing(w)) <= tol || (w.length > s.length && lev(s, w.slice(0, s.length)) <= tol)); };
+  const termos = v => norm(v).split(/\s+/).filter(t => t && !stop.has(t));
+  const brl = v => v.toLocaleString("pt-BR", {minimumFractionDigits:2, maximumFractionDigits:2});
+  const ct = Object.fromEntries(cats.map(c => [c.id, c]));
+  L.forEach(x => { x.h = norm([x.n, x.d, ct[x.c].t, x.k || "", "oleo lubrificante"].join(" ")); x.w = x.h.split(/\s+/).filter(Boolean); });
+  const q = document.getElementById("lq"), lx = document.getElementById("lx"), list = document.getElementById("llist"), cnt = document.getElementById("lcnt"), bar = document.getElementById("lcats");
+  let cat = "todos";
+  bar.innerHTML = [{id:"todos", t:"Todos"}, ...cats].map(c => `<button type="button" data-c="${c.id}" aria-pressed="${c.id === "todos"}">${c.t}</button>`).join("");
+  const draw = () => {
+    const terms = termos(q.value);
+    const pool = L.filter(x => cat === "todos" || x.c === cat);
+    let hits = pool.filter(x => terms.every(t => hit(t, x))), perto = false;
+    if (!hits.length && terms.length > 1) {
+      const sc = pool.map(x => [x, terms.filter(t => hit(t, x)).length]), best = Math.max(0, ...sc.map(s => s[1]));
+      if (best > 0) { hits = sc.filter(s => s[1] === best).map(s => s[0]); perto = true; }
+    }
+    lx.hidden = !q.value;
+    cnt.textContent = perto ? "Não achamos exatamente isso. Veja os mais parecidos:" : (hits.length === 1 ? "1 produto" : hits.length + " produtos");
+    if (!hits.length) { list.innerHTML = `<div class="empty">Nenhum produto encontrado. Tente outro nome ou <a href="https://wa.me/5531973328583">pergunte no WhatsApp</a>.</div>`; return; }
+    list.innerHTML = cats.map(c => {
+      const g = hits.filter(x => x.c === c.id);
+      if (!g.length) return "";
+      return `<div class="lgrp" style="--c:${c.c}"><h3><i></i>${c.t}</h3><div class="lrows">` + g.map(x => `<div class="lr"><div><b>${x.n}</b><small>${x.d}</small></div><div class="p"><em>R$</em>${brl(x.p)}</div></div>`).join("") + `</div></div>`;
+    }).join("");
+  };
+  q.addEventListener("input", draw);
+  lx.addEventListener("click", () => { q.value = ""; draw(); q.focus(); });
+  bar.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; bar.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", String(o === b))); draw(); });
+  draw();
+}
+</script>
+
+<style>
+.qual{background:#0b0c0e;color:#eef1f4}
+.qual .lead{color:#a7aeb7}
+.qual .tag{color:#ff5468}
+.qgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:start}
+.proveta{background:#16191d;border:1px solid #262a30;border-radius:20px;padding:20px;position:sticky;top:96px}
+.proveta svg{width:100%;height:auto;display:block}
+.proveta p{margin:10px 4px 0;font-size:14px;color:#a7aeb7}
+ol.steps{list-style:none;padding:0;margin:14px 0 26px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid #262a30}
+ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px;background:var(--red);color:#fff;font:italic 900 19px Barlow,sans-serif;display:grid;place-items:center}
+.formula{background:#16191d;border-left:5px solid var(--blue);border-radius:12px;padding:18px 22px}
+.formula code{font:italic 900 26px Barlow,sans-serif;color:#3dbcf2}
+.formula span{display:block;color:#a7aeb7;font-size:15px;margin-top:6px}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px;margin-top:40px}
+.spec{background:#16191d;border:1px solid #262a30;border-radius:18px;padding:20px 22px}
+.spec h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.spec h3 i{width:10px;height:22px;border-radius:3px;transform:skewX(-14deg)}
+.spec .big{font:italic 900 28px Barlow,sans-serif;margin:10px 0 0;white-space:nowrap}
+.spec small{color:#a7aeb7;font-size:14px;display:block}
+.rng{height:8px;border-radius:4px;background:#2a2f36;position:relative;margin:12px 0 8px}
+.rng i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--blue)}
+.rights{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:16px;margin-top:40px}
+.rights div{border-top:3px solid var(--red);padding-top:16px}
+.rights div:nth-child(2){border-color:var(--blue)}
+.rights p{margin:6px 0 0;color:#c4cad1;font-size:16px}
+.soon{margin-top:28px;border:2px dashed #3a4048;border-radius:16px;padding:18px 22px;color:#c4cad1}
+@media(max-width:860px){.qgrid{grid-template-columns:minmax(0,1fr)}.proveta{position:static;max-width:420px}}
+</style>
+<section class="band qual" id="qualidade"><div class="wrap">
+  <div class="tag">Qualidade</div>
+  <h2>Testamos cada carga antes de descarregar</h2>
+  <p class="lead">Seguimos a Cartilha do Posto Revendedor da ANP. Se o combustível estiver fora da especificação, ele é recusado e volta com o caminhão.</p>
+  <div class="qgrid">
+    <div class="proveta">
+      <svg viewBox="0 0 300 380" aria-label="Proveta com gasolina em cima e água com etanol embaixo">
+        <rect x="105" y="20" width="90" height="320" rx="10" fill="#ffffff10" stroke="#cfd5da" stroke-width="3"/>
+        <rect x="108" y="60" width="84" height="102" fill="#f3b33d" opacity=".9"/>
+        <rect x="108" y="162" width="84" height="175" rx="8" fill="#3dbcf2" opacity=".75"/>
+        <g stroke="#cfd5da" stroke-width="2" font-family="Barlow" font-size="13" fill="#cfd5da">
+          <line x1="195" y1="60" x2="212" y2="60"/><text x="218" y="64" stroke="none">100 mL</text>
+          <line x1="195" y1="162" x2="212" y2="162"/><text x="218" y="166" stroke="none">65,5 mL</text>
+          <line x1="195" y1="203" x2="212" y2="203"/><text x="218" y="207" stroke="none">50 mL</text>
+        </g>
+        <line x1="88" y1="162" x2="88" y2="203" stroke="#E3001B" stroke-width="4"/>
+        <text x="80" y="188" text-anchor="end" font-family="Barlow" font-weight="900" font-size="15" fill="#ff5468">A = 15,5</text>
+        <text x="80" y="112" text-anchor="end" font-family="Barlow" font-size="13" fill="#f3d79c">gasolina</text>
+        <text x="80" y="260" text-anchor="end" font-family="Barlow" font-size="13" fill="#9fdcf6">água + sal</text>
+        <text x="80" y="276" text-anchor="end" font-family="Barlow" font-size="13" fill="#9fdcf6">+ etanol</text>
+        <text x="150" y="370" text-anchor="middle" font-family="Barlow" font-style="italic" font-weight="900" font-size="20" fill="#fff">(15,5 × 2) + 1 = 32%</text>
+      </svg>
+      <p>Exemplo de leitura com gasolina dentro da norma.</p>
+    </div>
+    <div>
+      <h3>Teste da proveta: teor de etanol na gasolina</h3>
+      <ol class="steps">
+        <li><span>Colocamos <b>50 mL de gasolina</b> numa proveta de 100 mL, limpa e seca.</span></li>
+        <li><span>Completamos até <b>100 mL com água e sal</b> (solução de cloreto de sódio a 10%).</span></li>
+        <li><span>Tampamos e <b>invertemos a proveta 10 vezes</b>, sem agitar com força. O etanol passa da gasolina para a água.</span></li>
+        <li><span>Deixamos <b>em repouso por 10 minutos</b> numa superfície nivelada, até as camadas se separarem.</span></li>
+        <li><span>Medimos <b>quanto a camada de baixo cresceu</b> acima de 50 mL e calculamos o percentual de etanol.</span></li>
+      </ol>
+      <div class="formula">Teor de etanol: <code>V = (A × 2) + 1</code><span>A é o aumento da camada de água. A lei exige <b style="color:#fff">32% de etanol anidro</b> na gasolina comum (E32, em vigor desde 1º de agosto de 2026), com tolerância de 1 ponto: de 31% a 33%.</span></div>
+    </div>
+  </div>
+  <div class="specs" id="specs"></div>
+  <div class="rights">
+    <div><h3>Pode pedir o teste</h3><p>Todo cliente tem direito de pedir a análise da gasolina, do etanol e do diesel na hora. Os equipamentos ficam no posto.</p></div>
+    <div><h3>Amostra-testemunha</h3><p>Guardamos uma amostra lacrada de cada recebimento, assinada pelo posto e pelo motorista da distribuidora.</p></div>
+    <div><h3>Ouvidoria da ANP</h3><p>Reclamações não resolvidas pelo posto podem ir para a ANP: ligação gratuita 0800 970 0267.</p></div>
+  </div>
+  <div class="soon"><b style="color:#fff">Em breve:</b> resultados das análises de cada recebimento, com data, e os boletins de conformidade das distribuidoras.</div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:16px}
+.svc div{background:var(--soft);border-radius:18px;padding:24px}
+.svc svg{width:40px;height:40px;color:var(--red);margin-bottom:10px}
+.svc div:nth-child(even) svg{color:var(--blue2)}
+.svc p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.bath{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);margin-top:20px;border-radius:20px;overflow:hidden;background:var(--red);color:#fff}
+.bath .t{padding:30px 32px}
+.bath .t h3{font:italic 900 clamp(26px,3vw,34px) Barlow,sans-serif}
+.bath .t p{margin:10px 0 0;font-size:18px;opacity:.95}
+.bath .r{display:grid;grid-template-rows:1fr 1fr;background:var(--blue)}
+.bath .r div{padding:18px 28px;display:flex;flex-direction:column;justify-content:center}
+.bath .r div+div{border-top:1px solid #ffffff40}
+.bath .r strong{font:italic 900 32px Barlow,sans-serif;white-space:nowrap}
+@media(max-width:860px){.bath{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="servicos"><div class="wrap">
+  <div class="tag">Serviços</div>
+  <h2>Tudo para seguir viagem</h2>
+  <p class="lead">Além do abastecimento, o que você encontra no posto.</p>
+  <div class="svc">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/><rect x="6" y="6" width="6" height="4"/></svg><h3>Combustíveis</h3><p>Gasolina comum, gasolina aditivada Energy, etanol, diesel S10 e diesel S500.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10v4l2 3v11H5V10l2-3z"/><path d="M9 14h6"/></svg><h3>Arla 32 e lubrificantes</h3><p>Arla 32 para veículos a diesel e lubrificantes para o seu motor. <a href="#lubrificantes">Ver preços</a></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg><h3>Calibragem</h3><p>Calibre os pneus antes de pegar a estrada.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h4v3H6zM8 7v4M4 11h14v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/></svg><h3>Banheiros</h3><p>Banheiros à disposição dos clientes.</p></div>
+  </div>
+  <div class="bath">
+    <div class="t"><h3>Banho para caminhoneiros</h3><p>Motorista de carreta ou caminhão que abastece no posto ganha uma ficha para liberar o banho.</p></div>
+    <div class="r"><div><strong>Grátis</strong>abastecendo no posto</div><div><strong>R$ 10,00</strong>sem abastecer</div></div>
+  </div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;aspect-ratio:2.2/1}
+.ph{border-radius:18px;background:var(--soft);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--mute);padding:12px;font-size:15px}
+.ph:first-child{grid-row:span 2}
+.pf{position:relative;margin:0;padding:0;border:0;overflow:hidden;background:#050504}
+.pf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.pf figcaption{position:absolute;left:14px;bottom:12px;padding:5px 12px;border-radius:999px;background:#000000a0;color:#fff;font-weight:700;font-size:15px}
+.ph svg{width:48px;height:48px;color:var(--blue2);opacity:.8}
+.ph b{display:block;color:var(--ink);font-size:17px}
+@media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:none;aspect-ratio:auto}.ph{aspect-ratio:4/3}.ph:first-child{grid-column:span 2;grid-row:auto}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="tag">Fotos</div>
+  <h2>Conheça o posto</h2>
+  <p class="lead">Mais fotos do posto em breve.</p>
+  <div class="gal">
+    <figure class="ph pf"><img src="hero.jpg" alt="Fachada do Posto Rota 383 ao pôr do sol" loading="lazy"><figcaption>Fachada</figcaption></figure>
+    <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><b>Bombas</b>foto em breve</div></div>
+    <a class="ph pf" href="#lubrificantes" style="display:block"><img src="lub-fta.jpg" alt="Fluido FTA vendido no posto" loading="lazy"><figcaption style="position:absolute;left:14px;bottom:12px;padding:5px 12px;border-radius:999px;background:#000000a0;color:#fff;font-weight:700;font-size:15px">Lubrificantes</figcaption></a>
+    <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><b>Testes de qualidade</b>foto em breve</div></div>
+    <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><b>Banheiro e banho</b>foto em breve</div></div>
+  </div>
+</div></section>
+
+<style>
+.hist{background:var(--soft)}
+.tl{list-style:none;margin:0;padding:0 0 0 28px;position:relative;display:grid;gap:36px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:4px;background:linear-gradient(var(--red),var(--blue));border-radius:2px}
+.tl li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,36px);align-items:center}
+.tl li::before{content:"";position:absolute;left:-26px;top:10px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--red)}
+.tl time{display:block;font-weight:800;color:var(--red2);font-size:15px;margin-bottom:6px}
+.tl h3{margin-bottom:8px}
+.tl p{margin:0;color:var(--mute)}
+.tl figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.tl img{display:block;width:100%;height:auto}
+.hist .more{margin-top:32px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.tl li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hist" id="historia"><div class="wrap">
+  <div class="tag">Nossa história</div>
+  <h2>A construção do posto</h2>
+  <p class="lead">Do terreno de terra vermelha ao posto na MGC-383: os registros da obra, passo a passo.</p>
+  <ol class="tl">
+    <li><div><time datetime="2019-04-01">1º de abril de 2019</time><h3>Últimos detalhes para a pista</h3><p>A armação de ferro do piso da pista está toda montada sob a cobertura, com as fôrmas e as guias no lugar. A equipe finaliza os últimos detalhes antes da concretagem.</p></div><figure><img src="2019-04-01-ultimos-detalhes-pista.jpg" alt="Armação de ferro do piso da pista de abastecimento montada sob a cobertura metálica, com trabalhador ajustando a estrutura, prédio do posto à direita e eucaliptos ao fundo" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-03-27">27 de março de 2019</time><h3>Preparando o piso da pista</h3><p>Debaixo da cobertura, as fôrmas de madeira e a base do piso da pista de abastecimento estão montadas, prontas para a concretagem. O prédio central já está levantado e o terreno em volta, nivelado.</p></div><figure><img src="2019-03-27-piso-da-pista.jpg" alt="Pista de abastecimento em obra sob a cobertura metálica, com fôrmas de madeira e base do piso montadas, prédio central de alvenaria ao fundo e eucaliptos no horizonte" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-03-12">12 de março de 2019</time><h3>Armação da laje sobre os tanques</h3><p>A malha de ferro da laje que cobre os tanques está montada, com as bocas de visita das câmaras já posicionadas, aguardando a concretagem. Ao fundo, o prédio e a cobertura metálica.</p></div><figure><img src="2019-03-12-laje-tanques.jpg" alt="Malha de ferro da laje sobre os tanques, com as bocas circulares das câmaras, e a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-02-25">25 de fevereiro de 2019</time><h3>Prédio e cobertura tomando forma</h3><p>Com a cobertura metálica montada, o prédio central fica de pé e a equipe acerta o terreno em volta das câmaras dos tanques e das bombas.</p></div><figure><img src="2019-02-25-cobertura-concluida.jpg" alt="Cobertura metálica e prédio do posto em obra, com trabalhador acertando o terreno entre as câmaras azuis dos tanques" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-02-25">25 de fevereiro de 2019</time><h3>Obras no pátio</h3><p>Uma longa linha de concreto atravessa o terreno do pátio, com o prédio e a cobertura metálica já de pé ao fundo.</p></div><figure><img src="2019-02-25-patio-canaleta.jpg" alt="Linha de concreto atravessando o terreno de terra vermelha do pátio, com a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-02-12">12 de fevereiro de 2019</time><h3>Cobertura e prédio de pé</h3><p>A cobertura metálica e o prédio já estão levantados, enquanto as câmaras dos tanques e as tubulações das bombas são instaladas no chão.</p></div><figure><img src="2019-02-12-cobertura-e-tanques.jpg" alt="Cobertura metálica e prédio do posto em obra, com câmaras azuis dos tanques e tubulações no terreno" loading="lazy"></figure></li>
+    <li><div><time>2019 · data a confirmar</time><h3>Tanques instalados</h3><p>Os tanques de combustível são colocados na vala, antes de serem cobertos.</p></div><figure><img src="2019-tanques-instalados.jpg" alt="Três tanques de combustível azuis instalados na vala durante a obra do posto" loading="lazy"></figure></li>
+    <li><div><time datetime="2019-01-16">16 de janeiro de 2019</time><h3>Canaletas de drenagem</h3><p>Início das obras das canaletas para a drenagem do terreno.</p></div><figure><img src="2019-01-16-canaletas-drenagem.jpg" alt="Vala aberta no terreno para as canaletas de drenagem" loading="lazy"></figure></li>
+  </ol>
+  <p class="more">Mais fotos da obra em breve.</p>
+</div></section>
+
+<style>
+.loc{background:var(--soft)}
+.loc .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,56px);align-items:center}
+.map{display:block;position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.coord{font-variant-numeric:tabular-nums;color:var(--mute);font-size:15px;margin:0 0 22px}
+.lb{display:flex;flex-direction:column;gap:10px}
+.copied{min-height:22px;font-size:14px;color:var(--blue2);font-weight:700;margin-top:10px;overflow-wrap:anywhere}
+@media(max-width:860px){.loc .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band loc" id="localizacao"><div class="wrap">
+  <a class="map" href="https://www.google.com/maps/search/?api=1&query=-20.6030678,-43.9484674" aria-label="Abrir a localização do posto no Google Maps">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+      <rect width="400" height="300" fill="#edf1ec"/>
+      <g fill="#d3e6cc"><path d="M0 0h130l-30 90H0z"/><path d="M290 0h110v120l-80-20z"/><path d="M0 210l90-30 40 120H0z"/><path d="M300 200l100-20v120H270z"/></g>
+      <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"><path d="M150 0 Q170 120 120 300"/><path d="M240 150 Q320 170 400 150"/><path d="M0 120 Q90 130 160 110"/></g>
+      <path d="M-10 260 C90 230 150 190 230 150 S350 70 410 40" fill="none" stroke="#b8c2c9" stroke-width="18" stroke-linecap="round"/>
+      <path d="M-10 260 C90 230 150 190 230 150 S350 70 410 40" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+      <g transform="translate(60 214)"><rect x="-30" y="-13" width="60" height="24" rx="5" fill="#fff" stroke="#0b0c0e" stroke-width="2"/><text y="4" text-anchor="middle" font-family="Barlow" font-weight="800" font-size="12" fill="#0b0c0e">MGC-383</text></g>
+      <ellipse cx="230" cy="152" rx="16" ry="5" fill="#00000033"/>
+      <path d="M230 150c-6-12-20-22-20-38a20 20 0 0 1 40 0c0 16-14 26-20 38z" fill="#E3001B" stroke="#fff" stroke-width="3"/>
+      <circle cx="230" cy="112" r="7" fill="#fff"/>
+      <g transform="translate(230 60)"><rect x="-78" y="-20" width="156" height="32" rx="8" fill="#0b0c0e"/><text y="1" text-anchor="middle" font-family="Barlow" font-style="italic" font-weight="900" font-size="15" fill="#fff">Posto Rota 383 · km 18</text></g>
+      <g transform="translate(392 286)"><rect x="-150" y="-26" width="150" height="26" rx="6" fill="#ffffff" stroke="#e3e6ea"/><text x="-75" y="-8" text-anchor="middle" font-family="Barlow" font-weight="700" font-size="12" fill="#007fb6">Abrir no Google Maps ↗</text></g>
+    </svg>
+  </a>
+  <div>
+    <div class="tag">Localização</div>
+    <h2>Estamos no km 18 da MGC-383</h2>
+    <p class="lead" style="margin-bottom:8px">Rodovia MGC-383, km 18, nº 6000, bairro Alto dos Alecrins, São Brás do Suaçuí (MG).</p>
+    <p class="coord">GPS: -20.60307, -43.94847</p>
+    <div class="lb">
+      <a class="btn b-red" href="https://www.google.com/maps/dir/?api=1&destination=-20.6030678,-43.9484674">Traçar rota no Google Maps</a>
+      <a class="btn b-blue" href="https://waze.com/ul?ll=-20.6030678,-43.9484674&navigate=yes">Ir com o Waze</a>
+      <a class="btn b-line" href="https://wa.me/?text=Localiza%C3%A7%C3%A3o%20do%20Posto%20Rota%20383%20(MGC-383%2C%20km%2018%2C%20S%C3%A3o%20Br%C3%A1s%20do%20Sua%C3%A7u%C3%AD%20-%20MG)%3A%20https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3D-20.6030678%2C-43.9484674">Enviar localização pelo WhatsApp</a>
+      <button class="btn b-line" type="button" id="cp">Copiar link da localização</button>
+    </div>
+    <div class="copied" id="cpmsg" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:#0b0c0e;color:#fff;position:relative}
+.contact::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--red) 0 50%,var(--blue) 50%)}
+.contact .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.contact h3{font-size:16px;color:#a7aeb7;font-weight:700;margin-bottom:10px}
+.contact p{margin:0;font-size:17px}
+.contact .num{font:italic 900 30px Barlow,sans-serif;white-space:nowrap}
+.contact .btn{margin-top:14px}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.cad{display:flex;align-items:center;gap:20px;flex-wrap:wrap;border:2px dashed var(--line);border-radius:20px;padding:26px 28px;background:var(--soft)}
+.cad svg{width:46px;height:46px;color:var(--blue2);flex:none}
+.cad div{flex:1 1 18em}
+.cad h3{font:italic 900 clamp(24px,3vw,32px) Barlow,sans-serif}
+.cad p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.cad .wip{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:#f5b800;color:#0b0c0e;font-weight:800;font-size:15px;white-space:nowrap}
+</style>
+<section class="band" id="cadastro" style="padding-top:0"><div class="wrap">
+  <div class="cad">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
+    <div><h3>Cadastro de Cliente</h3><p>Em breve você poderá se cadastrar para receber novidades do posto.</p></div>
+    <span class="wip">Em construção</span>
+  </div>
+</div></section>
+
+<section class="band contact" id="contato"><div class="wrap">
+  <div><h3>WhatsApp</h3><p class="num">(31) 97332-8583</p><p>Ilton Oliveira, gerente</p><a class="btn b-wa" href="https://wa.me/5531973328583">Enviar mensagem</a></div>
+  <div><h3>Endereço</h3><p>Rodovia MGC-383, km 18, nº 6000<br>Bairro Alto dos Alecrins<br>São Brás do Suaçuí, MG<br>CEP 35495-000</p></div>
+  <div><h3>Horário</h3><p class="num">5h às 24h</p><p>Todos os dias, inclusive fins de semana e feriados.</p></div>
+</div></section>
+<style>
+/* Tocador pequeno no canto. Fica desligado ate ter o endereco da transmissao (stream) autorizado pela radio. */
+.mini{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:#0b0c0e;color:#fff;box-shadow:0 8px 24px #0006;font:700 15px Barlow,sans-serif}
+.mini button{width:44px;height:44px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;cursor:pointer}
+.mini button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.mini button svg{width:20px;height:20px}
+.mini small{display:block;font-weight:500;font-size:13px;opacity:.75}
+</style>
+<div class="mini" id="mini" hidden><button type="button" id="mplay" aria-label="Tocar rádio"></button><div><span id="mnome"></span><small id="mst">toque para ouvir</small></div><audio id="maud" preload="none"></audio></div>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Posto Rota 383 · Bandeira ALE · São Brás do Suaçuí, MG</span><span>Especificações conforme ANP, Cartilha do Posto Revendedor (2026) e Resolução CNPE nº 9/2026.</span></div></footer>
+
+<script>
+{
+  // Preencha os preços aqui (em reais). null = em atualização.
+  // avista = débito, Pix e dinheiro (mesmo preço); credito = cartão de crédito.
+  const atualizado = "06/12/2026";
+  const produtos = [
+    {n:"Gasolina comum", c:"#E3001B", credito:6.51, avista:6.19},
+    {n:"Gasolina aditivada Energy", c:"#009FE3", credito:6.66, avista:6.19},
+    {n:"Etanol", c:"#1fae5b", credito:4.40, avista:4.19},
+    {n:"Diesel S10", c:"#f5b800", credito:7.43, avista:7.02},
+    {n:"Diesel S500", c:"#8a1020", credito:7.14, avista:6.87},
+    {n:"Arla 32", c:"#5fc3ee", credito:null, avista:null}
+  ];
+  const num = v => v==null ? "—" : v.toFixed(2).replace(".", ",");
+  const nomes = {pix:"no Pix", debito:"no débito", dinheiro:"no dinheiro", credito:"no cartão de crédito"};
+  const render = m => {
+    document.getElementById("prices").innerHTML = produtos.map(p => {
+      const v = m === "credito" ? p.credito : p.avista;
+      return `<div class="pc" style="--c:${p.c}"><h3>${p.n}</h3><small>por litro</small><div class="v">${v==null?"":"<em>R$</em>"}${num(v)}</div><div class="k">${nomes[m]}</div></div>`;
+    }).join("");
+    document.querySelectorAll(".pay button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.m === m)));
+    // Destaque etanol x gasolina comum: etanol compensa até 70% do preço da gasolina.
+    const fx = document.getElementById("flex");
+    const pr = x => m === "credito" ? x.credito : x.avista;
+    const g = pr(produtos[0]), e = pr(produtos[2]);
+    if (g == null || e == null) { fx.hidden = true; return; }
+    const r = e / g * 100, lim = Math.floor(g * 0.7 * 100) / 100, ok = r <= 70;
+    fx.hidden = false;
+    fx.style.setProperty("--fc", ok ? "#1fae5b" : "#E3001B");
+    fx.innerHTML = `<div class="pct">${r.toFixed(1).replace(".", ",")}%<small>ETANOL ÷ GASOLINA</small></div>`
+      + `<b>${ok ? "Carro flex: abasteça com etanol" : "Carro flex: abasteça com gasolina"}</b>`
+      + `<p>Etanol <strong>R$ ${num(e)}</strong> ÷ gasolina comum <strong>R$ ${num(g)}</strong> ${nomes[m]}. O etanol rende cerca de 70% da gasolina, então compensa enquanto custar até <strong>R$ ${num(lim)}</strong>.</p>`;
+  };
+  document.querySelectorAll(".pay button").forEach(b => b.addEventListener("click", () => render(b.dataset.m)));
+  render("pix");
+  // Faixa corrida (direita para a esquerda). O aviso da aditivada só entra quando a Energy e a comum têm o mesmo preço à vista.
+  {
+    const gc = produtos[0].avista, ge = produtos[1].avista, et = produtos[2].avista, it = [];
+    if (gc != null && gc === ge) it.push(`<span class="ti t-ene">⛽ Gasolina aditivada Energy pelo mesmo preço da comum: <strong>R$ ${num(gc)}</strong> · Experimente!</span>`);
+    if (gc != null && et != null) {
+      const r = et / gc * 100, ok = r <= 70, pc = r.toFixed(1).replace(".", ",");
+      it.push(`<span class="ti ${ok ? "t-eta" : "t-gas"}">Carro flex: etanol custa <strong>${pc}%</strong> da gasolina · hoje ${ok ? "o etanol" : "a gasolina"} vale mais a pena</span>`);
+    }
+    it.push(`<a class="ti t-e32" href="#qualidade">Nossa gasolina tem <strong>32% de etanol</strong> (E32), como manda a lei · testamos cada carga</a>`);
+    const grp = it.join('<span class="sep" aria-hidden="true">◆</span>') + '<span class="sep" aria-hidden="true">◆</span>';
+    const trk = document.getElementById("trk"), box = document.getElementById("promo");
+    trk.innerHTML = `<div>${grp}</div><div aria-hidden="true">${grp}</div>`;
+    box.hidden = false;
+    const w = trk.firstElementChild.offsetWidth;
+    trk.style.setProperty("--dur", Math.max(18, w / 70) + "s");
+  }
+  if (atualizado) document.getElementById("upd").textContent = "Preços atualizados em " + atualizado + ".";
+
+  const specs = [
+    {t:"Gasolina comum", c:"#E3001B", v:"31% a 33%", s:"etanol anidro (E32)", lo:31, hi:33, min:25, max:40, x:"Massa específica mínima: 715 kg/m³. Cor: não pode ser azul."},
+    {t:"Etanol hidratado", c:"#1fae5b", v:"805,2 a 811,2", s:"kg/m³ a 20 °C", lo:805.2, hi:811.2, min:795, max:820, x:"Teor alcoólico: 92,5% a 94,6% em massa. Não pode ser azul nem laranja."},
+    {t:"Diesel S10", c:"#f5b800", v:"820,3 a 857,5", s:"kg/m³ a 20 °C (B15)", lo:820.3, hi:857.5, min:800, max:880, x:"Cor: de incolor a amarelada. Aspecto límpido e sem impurezas."},
+    {t:"Diesel S500", c:"#8a1020", v:"820,3 a 870,3", s:"kg/m³ a 20 °C (B15)", lo:820.3, hi:870.3, min:800, max:880, x:"Cor: vermelha, obrigatória por lei. Aspecto límpido e sem impurezas."}
+  ];
+  document.getElementById("specs").innerHTML = specs.map(s => {
+    const l = (s.lo - s.min) / (s.max - s.min) * 100, w = (s.hi - s.lo) / (s.max - s.min) * 100;
+    return `<div class="spec"><h3><i style="background:${s.c}"></i>${s.t}</h3><div class="big">${s.v}</div><small>${s.s}</small><div class="rng"><i style="left:${l}%;width:${w}%"></i></div><small>${s.x}</small></div>`;
+  }).join("");
+
+  const h = Number(new Intl.DateTimeFormat("pt-BR",{hour:"numeric",hourCycle:"h23",timeZone:"America/Sao_Paulo"}).format(new Date()));
+  const aberto = h >= 5;
+  document.getElementById("stat").textContent = aberto ? "Aberto agora, até meia-noite" : "Fechado agora, abre às 5h";
+  document.getElementById("dot").classList.toggle("off", !aberto);
+
+  // TOCADOR DE RADIO (preparado). Quando a radio autorizar e o site estiver no endereco proprio do posto,
+  // preencha stream com o endereco da transmissao enviado pela radio. Vazio = tocador desligado.
+  const radio = {nome:"Rádio CBN BH", stream:""};
+  if (radio.stream) {
+    const mini = document.getElementById("mini"), mb = document.getElementById("mplay"), au = document.getElementById("maud"), mst = document.getElementById("mst");
+    const icoPlay = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>', icoPause = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
+    document.getElementById("mnome").textContent = radio.nome;
+    mb.innerHTML = icoPlay; mini.hidden = false;
+    mb.addEventListener("click", async () => {
+      if (au.paused) {
+        au.src = radio.stream; mst.textContent = "conectando…";
+        try { await au.play(); mb.innerHTML = icoPause; mb.setAttribute("aria-label", "Pausar rádio"); mst.textContent = "ao vivo"; }
+        catch (e) { mst.textContent = "não foi possível tocar"; }
+      } else {
+        au.pause(); au.removeAttribute("src"); au.load(); mb.innerHTML = icoPlay; mb.setAttribute("aria-label", "Tocar rádio"); mst.textContent = "toque para ouvir";
+      }
+    });
+  }
+
+  const local = "https://www.google.com/maps/search/?api=1&query=-20.6030678,-43.9484674";
+  const cpmsg = document.getElementById("cpmsg");
+  document.getElementById("cp").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(local); cpmsg.textContent = "Link copiado. É só colar onde quiser."; }
+    catch (e) { cpmsg.textContent = local; }
+  });
+}
+</script>
+</body></html>
