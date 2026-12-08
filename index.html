@@ -106,7 +106,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 <div class="mapa-bg" id="mapaBg"></div>
 <nav class="mapa" id="mapa" aria-label="Mapa do site" inert>
   <div class="mh"><b>Mapa do site</b><button class="fx" type="button" id="mapaFx" aria-label="Fechar mapa do site">×</button></div>
-  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#destaques"><span><b>Fique por dentro</b><small>Análise, notícias, dicas e a obra</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#trabalhe"><span><b>Trabalhe conosco</b><small>Cadastre seu currículo</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
+  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#destaques"><span><b>Fique por dentro</b><small>Análise, notícias, dicas e a obra</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#trabalhe"><span><b>Trabalhe conosco</b><small>Cadastre seu currículo</small></span></a></li><li><a href="#avalie"><span><b>Avalie o atendimento</b><small>Dê sua nota</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
   <a class="btn b-wa wa" href="https://wa.me/5531973328583">Falar no WhatsApp</a>
 </nav>
 <script>
@@ -947,6 +947,61 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     try{window.top.location.href=url;}catch(_){location.href=url;}
     msg.className='msg full done';
     msg.innerHTML='<b class="obg">Obrigado pelo interesse em fazer parte da família Posto Rota 383 Ltda. Em breve faremos contato com você!</b>Seu e-mail abriu com o currículo preenchido. Confira e toque em enviar. Se não abriu, mande para <b>'+para+'</b>.';
+  });
+}
+</script>
+
+<style>
+.av .stars{display:flex;gap:6px;border:0;padding:0;margin:0}
+.av fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.av legend{font-weight:700;font-size:15px;padding:0;margin-bottom:6px}
+.av legend i{font-style:normal;color:var(--red2)}
+.av .stars input{position:absolute;opacity:0;width:1px;height:1px}
+.av .stars label{cursor:pointer;font-size:38px;line-height:1;color:var(--line);display:inline-block;min-width:44px;min-height:44px;text-align:center;font-weight:400;transition:color .15s,transform .15s}
+.av .stars label.on{color:#f5b800}
+.av .stars label:active{transform:scale(.9)}
+.av .stars input:focus-visible+label{outline:2px solid var(--blue);border-radius:8px}
+.av .avn{font-size:14px;color:var(--mute);min-height:1.2em}
+</style>
+<section class="band job av" id="avalie"><div class="wrap">
+  <div>
+    <span class="tag">Sua opinião</span>
+    <h2>Avalie nosso atendimento</h2>
+    <p class="lead">Dê uma nota de 1 a 5 estrelas. Leva menos de um minuto e nos ajuda a melhorar.</p>
+    <p class="mailinfo">Ao tocar em Enviar, o seu e-mail abre com a avaliação preenchida para <b>postorota383@gmail.com</b>. É só confirmar o envio.</p>
+  </div>
+  <form class="jf" id="avForm" novalidate>
+    <fieldset class="full" data-k="atendimento"><legend>Atendimento <i>*</i></legend><div class="stars"></div><span class="avn"></span></fieldset>
+    <fieldset class="full" data-k="rapidez"><legend>Rapidez <i>*</i></legend><div class="stars"></div><span class="avn"></span></fieldset>
+    <fieldset class="full" data-k="banheiros"><legend>Limpeza dos banheiros <i>*</i></legend><div class="stars"></div><span class="avn"></span></fieldset>
+    <label class="full">Comentário<textarea name="coment" placeholder="Elogio, reclamação ou sugestão (opcional)"></textarea></label>
+    <button class="btn b-red full" type="submit">Enviar avaliação</button>
+    <p class="msg full" id="avMsg" aria-live="polite"></p>
+  </form>
+</div></section>
+<script>
+{
+  const f=document.getElementById('avForm'), msg=document.getElementById('avMsg'), para='postorota383@gmail.com';
+  const txt=['','Péssimo','Ruim','Regular','Bom','Ótimo'];
+  f.querySelectorAll('fieldset[data-k]').forEach(fs=>{
+    const k=fs.dataset.k, box=fs.querySelector('.stars'), nota=fs.querySelector('.avn');
+    for(let i=1;i<=5;i++) box.insertAdjacentHTML('beforeend','<input type="radio" name="'+k+'" id="av-'+k+'-'+i+'" value="'+i+'"><label for="av-'+k+'-'+i+'" aria-label="'+i+' de 5 estrelas: '+txt[i]+'">★</label>');
+    const pinta=v=>box.querySelectorAll('label').forEach((l,j)=>l.classList.toggle('on',j<v));
+    box.addEventListener('change',e=>{const v=+e.target.value;pinta(v);nota.textContent=v+' de 5 · '+txt[v];});
+  });
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=Object.fromEntries(new FormData(f)); const faltam=[];
+    for(const [k,n] of [['atendimento','atendimento'],['rapidez','rapidez'],['banheiros','limpeza dos banheiros']]) if(!d[k]) faltam.push(n);
+    if(faltam.length){msg.className='msg full err';msg.textContent='Falta dar nota para: '+faltam.join(', ')+'.';return;}
+    const est=v=>'★'.repeat(v)+'☆'.repeat(5-v)+' ('+v+' de 5 · '+txt[v]+')';
+    const media=((+d.atendimento + +d.rapidez + +d.banheiros)/3).toFixed(1).replace('.',',');
+    const assunto='Avaliação do atendimento: média '+media+' de 5';
+    const corpo=['Atendimento: '+est(+d.atendimento),'Rapidez: '+est(+d.rapidez),'Limpeza dos banheiros: '+est(+d.banheiros),'','Média: '+media+' de 5','','Comentário:',(d.coment||'').trim()||'(sem comentário)'].join('\n');
+    const url='mailto:'+para+'?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(corpo);
+    try{window.top.location.href=url;}catch(_){location.href=url;}
+    msg.className='msg full done';
+    msg.innerHTML='<b class="obg">Obrigado pela sua avaliação!</b>Seu e-mail abriu com a avaliação preenchida. Confira e toque em enviar. Se não abriu, mande para <b>'+para+'</b>.';
   });
 }
 </script>
