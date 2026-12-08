@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Posto Rota 383</title>
+<meta name="claude:search" content="Site do Posto Rota 383, posto de combustível de beira de estrada. Mostra preços dos combustíveis, tabela de lubrificantes, testes de qualidade, serviços, calculadora, história da construção, localização e contato. Tem um formulário Trabalhe conosco para cadastrar currículo por e-mail. Visual em branco, vermelho e azul.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;0,800;1,800;1,900&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE  confiante e direto, posto de estrada falando com motoristas e caminhoneiros
    IDEA   a testeira do posto: faixa vermelha e azul da bandeira ALE sobre o branco
@@ -78,15 +79,15 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 </style>
 <header class="top"><div class="wrap">
   <button class="hamb" type="button" id="mapaBtn" aria-label="Abrir mapa do site" aria-expanded="false" aria-controls="mapa"><span></span></button>
-  <a class="brand" href="#inicio"><i><b></b><b></b></i>Posto Rota 383</a>
-  <nav><a href="#precos">Preços</a><a href="#lubrificantes">Lubrificantes</a><a href="#qualidade">Qualidade</a><a href="#servicos">Serviços</a><a href="#calculadora">Calculadora</a><a href="#historia">Nossa história</a><a href="#localizacao">Localização</a><a href="#cadastro">Cadastro</a><a href="#contato">Contato</a></nav>
+  <span class="brand" aria-hidden="true"></span>
+  <nav><a href="#precos">Preços</a><a href="#lubrificantes">Lubrificantes</a><a href="#qualidade">Qualidade</a><a href="#servicos">Serviços</a><a href="#calculadora">Calculadora</a><a href="#historia">Nossa história</a><a href="#localizacao">Localização</a><a href="#cadastro">Cadastro</a><a href="#trabalhe">Trabalhe conosco</a><a href="#contato">Contato</a></nav>
   <a class="btn b-line cadbtn" href="#cadastro">Cadastro</a>
   <a class="btn b-wa" href="https://wa.me/5531973328583">WhatsApp</a>
 </div></header>
 <div class="mapa-bg" id="mapaBg"></div>
 <nav class="mapa" id="mapa" aria-label="Mapa do site" inert>
   <div class="mh"><b>Mapa do site</b><button class="fx" type="button" id="mapaFx" aria-label="Fechar mapa do site">×</button></div>
-  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#qualidade"><span><b>Qualidade</b><small>Como testamos cada carga</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#historia"><span><b>Nossa história</b><small>A construção do posto</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
+  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#qualidade"><span><b>Qualidade</b><small>Como testamos cada carga</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#historia"><span><b>Nossa história</b><small>A construção do posto</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#trabalhe"><span><b>Trabalhe conosco</b><small>Cadastre seu currículo</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
   <a class="btn b-wa wa" href="https://wa.me/5531973328583">Falar no WhatsApp</a>
 </nav>
 <script>
@@ -107,6 +108,12 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:center}
 .hero h1{font:italic 900 clamp(46px,6.4vw,82px)/.95 Barlow,sans-serif;letter-spacing:-.02em;margin:6px 0 14px}
 .hero h1 span{color:var(--red)}
+.hero p.band-ale{font:italic 800 clamp(20px,2vw,24px) Barlow,sans-serif;color:var(--ink);margin:0 0 22px}
+.hero p.sub2{font-size:clamp(18px,1.8vw,21px);color:var(--mute);margin:0 0 16px;max-width:40ch}
+@media(max-width:860px){.sidecol{order:2}}
+.hero h1.hemb{margin:4px 0 18px;line-height:0}
+.hero h1.hemb svg{display:block;height:clamp(190px,26vw,300px);width:auto;filter:drop-shadow(0 6px 14px #0003)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero p.sub{font-size:clamp(18px,1.8vw,21px);color:var(--mute);margin:0 0 22px;max-width:34ch}
 .status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:var(--soft);font-weight:700;margin-bottom:24px}
 .dot{width:11px;height:11px;border-radius:50%;background:#1fae5b;box-shadow:0 0 0 5px color-mix(in srgb,#1fae5b 22%,transparent)}
@@ -131,8 +138,8 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 <section class="band hero" id="inicio"><div class="wrap">
   <div>
     <div class="tag">MGC-383 · km 18 · São Brás do Suaçuí, MG</div>
-    <h1>Posto <span>Rota 383</span></h1>
-    <p class="sub">Combustível testado a cada carga, preço justo e banho para caminhoneiro. Bandeira ALE.</p>
+    <h1 class="hemb"><span class="sr">Posto Rota 383</span><svg viewBox="0 0 400 460" width="261" height="300" aria-hidden="true"><defs><linearGradient id="rlMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f2"/><stop offset=".45" stop-color="#d2d2cf"/><stop offset=".7" stop-color="#e9e9e6"/><stop offset="1" stop-color="#a9aaa7"/></linearGradient><path id="rlEsc" d="M 64 36 C 120 24 168 30 200 56 C 232 30 280 24 336 36 C 344 62 358 76 376 82 C 362 130 356 170 366 222 C 378 300 320 372 200 426 C 80 372 22 300 34 222 C 44 170 38 130 24 82 C 42 76 56 62 64 36 Z"/><clipPath id="rlClip"><use href="#rlEsc" transform="translate(200 236) scale(.9) translate(-200 -236)"/></clipPath></defs><use href="#rlEsc" fill="url(#rlMetal)" stroke="#3a3a3a" stroke-width="10" stroke-linejoin="round"/><use href="#rlEsc" fill="none" stroke="#262626" stroke-width="4" stroke-linejoin="round" transform="translate(200 236) scale(.9) translate(-200 -236)"/><rect x="0" y="186" width="400" height="6" fill="#262626" clip-path="url(#rlClip)"/><g fill="#262626" font-family="'Libre Baskerville',Georgia,serif" font-weight="700" font-style="normal" text-anchor="middle"><text x="202" y="160" font-size="64" letter-spacing="5">ROTA</text><text x="200" y="330" font-size="124">383</text></g></svg></h1><script>(function(){var s=document.querySelector('.hemb svg');if(!s)return;var c=s.cloneNode(true);c.setAttribute('xmlns','http://www.w3.org/2000/svg');var l=document.createElement('link');l.rel='icon';l.type='image/svg+xml';l.href='data:image/svg+xml,'+encodeURIComponent(c.outerHTML);document.head.appendChild(l)})();</script>
+    <p class="sub band-ale">Bandeira ALE</p>
     <div class="status"><span class="dot" id="dot"></span><span id="stat">Aberto agora</span></div>
     <div class="cta">
       <a class="btn b-wa" href="https://wa.me/5531973328583"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7a11 11 0 0 1-4.5-4c-.3-.5-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>Chamar no WhatsApp</a>
@@ -140,6 +147,8 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
       <a class="btn b-blue" href="https://waze.com/ul?ll=-20.6030678,-43.9484674&navigate=yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11l18-8-8 18-2-8z"/></svg>Rota no Waze</a>
     </div>
   </div>
+  <div class="sidecol">
+  <p class="sub2">Combustível testado a cada carga, preço justo e banho para caminhoneiro.</p>
   <div class="scene">
     <img src="hero.jpg" alt="Posto Rota 383 ao pôr do sol, com a cobertura da bandeira ALE acesa" width="1080" height="1122">
     <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMax slice">
@@ -163,6 +172,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
       <g class="truck"><rect x="0" y="388" width="160" height="50" rx="4" fill="#ffffff"/><rect x="0" y="420" width="160" height="6" fill="#009FE3"/><rect x="162" y="400" width="52" height="38" rx="6" fill="#E3001B"/><rect x="186" y="406" width="22" height="13" fill="#bfe7f8"/><circle cx="30" cy="442" r="11" fill="#111"/><circle cx="58" cy="442" r="11" fill="#111"/><circle cx="190" cy="442" r="11" fill="#111"/></g>
       <g transform="translate(28 300)"><rect x="17" y="40" width="8" height="52" fill="#cfd5da"/><rect width="42" height="50" rx="5" fill="#fff" stroke="#0b0c0e" stroke-width="3"/><text x="21" y="20" text-anchor="middle" font-family="Barlow" font-weight="800" font-size="11" fill="#0b0c0e">KM</text><text x="21" y="42" text-anchor="middle" font-family="Barlow" font-weight="900" font-size="20" fill="#0b0c0e">18</text></g>
     </svg>
+  </div>
   </div>
 </div></section>
 <div class="band facts"><div class="wrap">
@@ -695,6 +705,68 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <span class="wip">Em construção</span>
   </div>
 </div></section>
+
+<style>
+.job .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.job .vagas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.job .vagas li{padding:6px 14px;border-radius:999px;background:var(--soft);font-weight:700;font-size:15px}
+.job .mailinfo{font-size:16px;color:var(--mute)}
+.job .mailinfo b{color:var(--ink);overflow-wrap:anywhere}
+.jf{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--red);border-radius:20px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px}
+.jf .full{grid-column:1/-1}
+.jf label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
+.jf label i{font-style:normal;color:var(--red2)}
+.jf input,.jf select,.jf textarea{font:16px/1.4 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+.jf textarea{min-height:110px;resize:vertical}
+.jf input:focus,.jf select:focus,.jf textarea:focus{outline:none;border-color:var(--blue)}
+.jf .ok{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500;color:var(--mute)}
+.jf .ok input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:var(--red)}
+.jf .btn{width:100%}
+.jf .msg{margin:0;font-size:15px;color:var(--mute)}
+.jf .msg.err{color:var(--red2);font-weight:700}
+.jf .msg.done{color:var(--ink);background:var(--soft);border-left:5px solid #1fae5b;border-radius:12px;padding:14px 16px}
+.jf .msg .obg{display:block;font:italic 800 20px/1.2 Barlow,sans-serif;margin-bottom:6px}
+@media(max-width:860px){.job .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.jf{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band job" id="trabalhe"><div class="wrap">
+  <div>
+    <span class="tag">Trabalhe conosco</span>
+    <h2>Trabalhe conosco: cadastre aqui seu currículo</h2>
+    <p class="lead">Quer fazer parte da equipe do Posto Rota 383? Preencha os dados ao lado. Quando abrir uma vaga, entramos em contato.</p>
+    <ul class="vagas"><li>Frentista</li><li>Caixa</li><li>Serviços gerais</li><li>Administração</li></ul>
+    <p class="mailinfo">Ao tocar em Enviar, o seu e-mail abre com tudo preenchido para <b>selecao@postorota383.com.br</b>. Se quiser, anexe o currículo em PDF ou foto antes de mandar.</p>
+  </div>
+  <form class="jf" id="jobForm" novalidate>
+    <label class="full">Nome completo <i>*</i><input name="nome" autocomplete="name" required></label>
+    <label>Telefone ou WhatsApp <i>*</i><input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(31) 9 0000-0000" required></label>
+    <label>Cidade onde mora <i>*</i><input name="cidade" autocomplete="address-level2" required></label>
+    <label>Vaga de interesse <i>*</i><select name="vaga" required><option value="">Escolha</option><option>Frentista</option><option>Caixa</option><option>Serviços gerais</option><option>Administração</option><option>Qualquer vaga</option></select></label>
+    <label>Escolaridade <i>*</i><select name="escola" required><option value="">Escolha</option><option>Fundamental incompleto</option><option>Fundamental completo</option><option>Médio incompleto</option><option>Médio completo</option><option>Técnico</option><option>Superior incompleto</option><option>Superior completo</option></select></label>
+    <label class="full">Experiência <i>*</i><textarea name="exp" placeholder="Onde trabalhou, qual função e por quanto tempo. Se for o primeiro emprego, escreva aqui." required></textarea></label>
+    <label class="full ok"><input type="checkbox" name="ok" required><span>Autorizo o Posto Rota 383 a guardar meus dados só para seleção de vagas.</span></label>
+    <button class="btn b-red full" type="submit">Enviar currículo</button>
+    <p class="msg full" id="jobMsg" aria-live="polite"></p>
+  </form>
+</div></section>
+<script>
+{
+  const f=document.getElementById('jobForm'), msg=document.getElementById('jobMsg'), para='selecao@postorota383.com.br';
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=Object.fromEntries(new FormData(f)); const faltam=[];
+    for(const [k,n] of [['nome','nome'],['tel','telefone'],['cidade','cidade'],['vaga','vaga'],['escola','escolaridade'],['exp','experiência']]) if(!(d[k]||'').trim()) faltam.push(n);
+    if(faltam.length){msg.className='msg full err';msg.textContent='Falta preencher: '+faltam.join(', ')+'.';return;}
+    if(!d.ok){msg.className='msg full err';msg.textContent='Marque a autorização para enviar.';return;}
+    const assunto='Currículo: '+d.vaga+' - '+d.nome.trim();
+    const corpo=['Nome: '+d.nome.trim(),'Telefone/WhatsApp: '+d.tel.trim(),'Cidade: '+d.cidade.trim(),'Vaga de interesse: '+d.vaga,'Escolaridade: '+d.escola,'','Experiência:',d.exp.trim(),'','Autorizo o Posto Rota 383 a guardar meus dados só para seleção de vagas.','','(Se quiser, anexe seu currículo em PDF ou foto antes de enviar.)'].join('\n');
+    const url='mailto:'+para+'?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(corpo);
+    try{window.top.location.href=url;}catch(_){location.href=url;}
+    msg.className='msg full done';
+    msg.innerHTML='<b class="obg">Obrigado pelo interesse em fazer parte da família Posto Rota 383 Ltda. Em breve faremos contato com você!</b>Seu e-mail abriu com o currículo preenchido. Confira e toque em enviar. Se não abriu, mande para <b>'+para+'</b>.';
+  });
+}
+</script>
 
 <section class="band contact" id="contato"><div class="wrap">
   <div><h3>WhatsApp</h3><p class="num">(31) 97332-8583</p><p>Ilton Oliveira, gerente</p><a class="btn b-wa" href="https://wa.me/5531973328583">Enviar mensagem</a></div>
