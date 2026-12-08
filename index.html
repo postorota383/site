@@ -1,10 +1,9 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Posto Rota 383</title>
-<meta name="claude:search" content="Site do Posto Rota 383, posto de combustível de beira de estrada. Mostra preços dos combustíveis, tabela de lubrificantes, testes de qualidade, serviços, calculadora, história da construção, localização e contato. Tem um formulário Trabalhe conosco para cadastrar currículo por e-mail. Visual em branco, vermelho e azul.">
+<meta name="claude:search" content="Site do Posto Rota 383, posto de combustível de beira de estrada. Mostra preços dos combustíveis, tabela de lubrificantes, um carrossel de destaques (análise dos combustíveis e fotos da construção), serviços, calculadora, localização e contato. Tem um formulário Trabalhe conosco para cadastrar currículo por e-mail. Visual em branco, vermelho e azul. Pode ser instalado como app, com ícone na tela inicial.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;0,800;1,800;1,900&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +36,27 @@ h3{font-size:21px;font-weight:800}
 .b-line{background:var(--card);border-color:var(--line);color:var(--ink)}
 .b-wa{background:#1fae5b;color:#fff}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="application-name" content="Posto">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Posto">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>
+.inst{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9999;max-width:520px;margin:0 auto;background:#111;color:#f2f4f6;border:1px solid #2a2f36;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.45);padding:12px 12px 12px 12px;display:flex;gap:12px;align-items:center;font-family:Barlow,system-ui,sans-serif;transform:translateY(140%);transition:transform .35s ease}
+.inst.on{transform:none}
+.inst img{width:52px;height:52px;border-radius:50%;flex:none}
+.inst .t{flex:1;min-width:0;font-size:14px;line-height:1.3}
+.inst .t b{display:block;font-size:16px}
+.inst .ios{display:none;margin-top:2px;color:#a7aeb7}
+.inst.ios-on .ios{display:block}.inst.ios-on .ok{display:none}
+.inst .ok{background:#E3001B;color:#fff;border:0;border-radius:10px;padding:10px 14px;font:700 15px Barlow,system-ui,sans-serif;cursor:pointer;flex:none}
+.inst .x{background:none;border:0;color:#a7aeb7;font-size:24px;line-height:1;padding:4px 6px;cursor:pointer;flex:none}
+.inst svg{width:15px;height:15px;vertical-align:-2px}
 </style>
 </head><body>
 
@@ -85,7 +105,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 <div class="mapa-bg" id="mapaBg"></div>
 <nav class="mapa" id="mapa" aria-label="Mapa do site" inert>
   <div class="mh"><b>Mapa do site</b><button class="fx" type="button" id="mapaFx" aria-label="Fechar mapa do site">×</button></div>
-  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#qualidade"><span><b>Qualidade</b><small>Como testamos cada carga</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#historia"><span><b>Nossa história</b><small>A construção do posto</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#trabalhe"><span><b>Trabalhe conosco</b><small>Cadastre seu currículo</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
+  <ol><li><a href="#inicio"><span><b>Início</b><small>Topo da página</small></span></a></li><li><a href="#precos"><span><b>Preços</b><small>Preço do litro hoje</small></span></a></li><li><a href="#lubrificantes"><span><b>Lubrificantes</b><small>Óleos, fluidos e fotos</small></span></a></li><li><a href="#destaques"><span><b>Fique por dentro</b><small>Análise, notícias, dicas e a obra</small></span></a></li><li><a href="#servicos"><span><b>Serviços</b><small>Calibragem, banho e mais</small></span></a></li><li><a href="#calculadora"><span><b>Calculadora</b><small>Faça a sua conta</small></span></a></li><li><a href="#localizacao"><span><b>Localização</b><small>Km 18 da MGC-383</small></span></a></li><li><a href="#cadastro"><span><b>Cadastro</b><small>Cadastro de cliente</small></span></a></li><li><a href="#trabalhe"><span><b>Trabalhe conosco</b><small>Cadastre seu currículo</small></span></a></li><li><a href="#contato"><span><b>Contato</b><small>WhatsApp e telefone</small></span></a></li></ol>
   <a class="btn b-wa wa" href="https://wa.me/5531973328583">Falar no WhatsApp</a>
 </nav>
 <script>
@@ -258,6 +278,12 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 .lrows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:8px}
 .lr{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
 .lr b{font-weight:700;font-size:17px;line-height:1.25}
+.lr .ln{flex:1;min-width:0}
+.lth{flex:none;width:56px;height:56px;border-radius:10px;overflow:hidden;background:var(--soft);display:grid;place-items:center}
+.lth img{width:100%;height:100%;object-fit:cover}
+.lth i{font-style:normal;font-size:10px;line-height:1.15;color:var(--mute);text-align:center}
+.lpick{border:2px dashed var(--line);border-radius:14px;padding:18px 20px;color:var(--mute);font-size:16px;margin-top:6px}
+.lfotos[hidden],.lfotos figure[hidden]{display:none}
 .lr small{display:block;color:var(--mute);font-size:14px}
 .lr .p{font:italic 900 24px Barlow,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
 .lr .p em{font-size:14px;font-style:normal;font-weight:700;margin-right:3px}
@@ -272,13 +298,13 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 <section class="band lub" id="lubrificantes"><div class="wrap">
   <div class="tag">Lubrificantes</div>
   <h2>Óleos e fluidos: ache o seu</h2>
-  <p class="lead">Digite a marca ou a viscosidade, como <b>Mobil</b> ou <b>5W30</b>, e veja o preço.</p>
+  <p class="lead">Escolha para que é o óleo e veja só os produtos daquele tipo. Ou digite a marca ou a viscosidade, como <b>Mobil</b> ou <b>5W30</b>.</p>
   <div class="lfotos" id="lfotos" aria-label="Fotos de lubrificantes vendidos no posto"><div class="ltrk" id="ltrk">
-    <figure><img src="lub-lubrax.jpg" alt="Dois frascos de 1 litro de Lubrax 15W-40 para motores a diesel: Extra Turbo e Top Turbo" loading="lazy"><figcaption>Lubrax 15W-40 · Diesel</figcaption></figure>
-    <figure><img src="lub-elaion-ypf.jpg" alt="Três frascos YPF Elaion: F50J 5W-30, F50 5W-40 e F30 15W-40" loading="lazy"><figcaption>YPF Elaion</figcaption></figure>
-    <figure><img src="lub-mobil-supermoto.jpg" alt="Frasco de 1 litro de Mobil Super Moto 20W-50 4T mineral" loading="lazy" style="object-position:50% 45%"><figcaption>Mobil Super Moto · 20W-50</figcaption></figure>
-    <figure><img src="lub-fta.jpg" alt="Frasco de 1 litro do fluido Uni FTA Ingrax, Tipo A Sufixo A" loading="lazy"><figcaption>Fluido FTA Uni · Ingrax</figcaption></figure>
-    <figure><img src="lub-motul-5100.jpg" alt="Frasco de 1 litro de Motul 5100 4T 15W-50 para motos" loading="lazy" style="object-position:50% 40%"><figcaption>Motul 5100 4T · 15W-50</figcaption></figure>
+    <figure data-c="diesel"><img src="lub-lubrax.jpg" alt="Dois frascos de 1 litro de Lubrax 15W-40 para motores a diesel: Extra Turbo e Top Turbo" loading="lazy"><figcaption>Lubrax 15W-40 · Diesel</figcaption></figure>
+    <figure data-c="carro"><img src="lub-elaion-ypf.jpg" alt="Três frascos YPF Elaion: F50J 5W-30, F50 5W-40 e F30 15W-40" loading="lazy"><figcaption>YPF Elaion</figcaption></figure>
+    <figure data-c="moto"><img src="lub-mobil-supermoto.jpg" alt="Frasco de 1 litro de Mobil Super Moto 20W-50 4T mineral" loading="lazy" style="object-position:50% 45%"><figcaption>Mobil Super Moto · 20W-50</figcaption></figure>
+    <figure data-c="cambio"><img src="lub-fta.jpg" alt="Frasco de 1 litro do fluido Uni FTA Ingrax, Tipo A Sufixo A" loading="lazy"><figcaption>Fluido FTA Uni · Ingrax</figcaption></figure>
+    <figure data-c="moto"><img src="lub-motul-5100.jpg" alt="Frasco de 1 litro de Motul 5100 4T 15W-50 para motos" loading="lazy" style="object-position:50% 40%"><figcaption>Motul 5100 4T · 15W-50</figcaption></figure>
   </div></div>
   <script>
   // Carrossel: corre da direita para a esquerda, para um instante em cada foto e continua.
@@ -296,7 +322,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
       busy=false;
     }
     function go(){
-      if(hold||busy||document.hidden) return;
+      if(hold||busy||document.hidden||trk.dataset.parado) return;
       busy=true; i++;
       trk.style.transition='transform '+MOVE+'ms ease-in-out';
       trk.style.transform='translateX('+(-i*step())+'px)';
@@ -325,18 +351,18 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 {
   // Tabela de lubrificantes. Para atualizar um preço, troque o número em p.
   const cats = [
-    {id:"carro", t:"Óleo para carro", c:"#E3001B"},
-    {id:"moto", t:"Óleo para moto", c:"#009FE3"},
-    {id:"diesel", t:"Linha diesel", c:"#f5b800"},
-    {id:"cambio", t:"Câmbio e transmissão", c:"#8a1020"},
+    {id:"carro", t:"Carro", c:"#E3001B"},
+    {id:"diesel", t:"Caminhão e diesel", c:"#f5b800"},
+    {id:"moto", t:"Moto", c:"#009FE3"},
+    {id:"cambio", t:"Câmbio", c:"#8a1020"},
     {id:"outros", t:"Radiador, freio e outros", c:"#1fae5b"}
   ];
   const L = [
     {n:"Lubrax 15W40", d:"1 litro", c:"carro", p:50},
     {n:"Lubrax 20W50", d:"1 litro", c:"carro", p:50},
-    {n:"Elaion 20W50", d:"1 litro", c:"carro", p:50},
-    {n:"Elaion 10W40", d:"1 litro", c:"carro", p:50},
-    {n:"Elaion 5W30", d:"1 litro", c:"carro", p:50},
+    {n:"Elaion 20W50", d:"1 litro", c:"carro", p:50, f:"lub-elaion-ypf.jpg"},
+    {n:"Elaion 10W40", d:"1 litro", c:"carro", p:50, f:"lub-elaion-ypf.jpg"},
+    {n:"Elaion 5W30", d:"1 litro", c:"carro", p:50, f:"lub-elaion-ypf.jpg"},
     {n:"Mobil 15W40", d:"1 litro", c:"carro", p:60},
     {n:"Mobil 10W40", d:"1 litro", c:"carro", p:60},
     {n:"Mobil 5W40", d:"1 litro", c:"carro", p:60},
@@ -350,16 +376,16 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
     {n:"Petrobras 5W30", d:"1 litro", c:"carro", p:50},
     {n:"Óleo 2T", d:"200 mL", c:"moto", p:25, k:"dois tempos"},
     {n:"Óleo 2T", d:"500 mL", c:"moto", p:35, k:"dois tempos"},
-    {n:"Motul 5100", d:"1 litro", c:"moto", p:77, k:"4 tempos"},
+    {n:"Motul 5100", d:"1 litro · 15W-50 · 4 tempos", c:"moto", p:77, k:"4 tempos", f:"lub-motul-5100.jpg"},
     {n:"10W30 Moto", d:"1 litro", c:"moto", p:50, k:"4 tempos"},
     {n:"20W50 Moto", d:"1 litro", c:"moto", p:50, k:"4 tempos"},
-    {n:"Lubrax 15W40 Turbo", d:"1 litro", c:"diesel", p:60, k:"caminhao"},
-    {n:"Top Turbo 15W40 Essencial", d:"1 litro", c:"diesel", p:60, k:"caminhao"},
+    {n:"Lubrax 15W40 Turbo", d:"1 litro", c:"diesel", p:60, k:"caminhao", f:"lub-lubrax.jpg"},
+    {n:"Top Turbo 15W40 Essencial", d:"1 litro", c:"diesel", p:60, k:"caminhao", f:"lub-lubrax.jpg"},
     {n:"Top Turbo 15W40 Essencial", d:"4 litros", c:"diesel", p:210, k:"caminhao"},
     {n:"Elaion 5W30 Diesel", d:"1 litro", c:"diesel", p:60},
     {n:"Aditivo diesel", d:"unidade", c:"diesel", p:23},
     {n:"GLS 90", d:"1 litro", c:"cambio", p:50, k:"engrenagem diferencial cambio"},
-    {n:"ATF / FTA", d:"1 litro", c:"cambio", p:60, k:"fluido cambio automatico transmissao direcao hidraulica uni ingrax"},
+    {n:"ATF / FTA", d:"1 litro", c:"cambio", p:60, f:"lub-fta.jpg", k:"fluido cambio automatico transmissao direcao hidraulica uni ingrax"},
     {n:"Paraflu concentrado", d:"unidade", c:"outros", p:30, k:"radiador arrefecimento aditivo"},
     {n:"Paraflu pronto para uso", d:"unidade", c:"outros", p:25, k:"radiador arrefecimento aditivo"},
     {n:"Fluido de freio DOT 3", d:"unidade", c:"outros", p:30, k:"dot3"},
@@ -382,11 +408,22 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
   const ct = Object.fromEntries(cats.map(c => [c.id, c]));
   L.forEach(x => { x.h = norm([x.n, x.d, ct[x.c].t, x.k || "", "oleo lubrificante"].join(" ")); x.w = x.h.split(/\s+/).filter(Boolean); });
   const q = document.getElementById("lq"), lx = document.getElementById("lx"), list = document.getElementById("llist"), cnt = document.getElementById("lcnt"), bar = document.getElementById("lcats");
-  let cat = "todos";
-  bar.innerHTML = [{id:"todos", t:"Todos"}, ...cats].map(c => `<button type="button" data-c="${c.id}" aria-pressed="${c.id === "todos"}">${c.t}</button>`).join("");
+  let cat = null;
+  bar.innerHTML = cats.map(c => `<button type="button" data-c="${c.id}" aria-pressed="false">${c.t}</button>`).join("");
+  // Carrossel de fotos: mostra só as fotos do tipo escolhido (todas, enquanto nada foi escolhido).
+  const fotos = c => {
+    const trk = document.getElementById("ltrk"), figs = [...trk.querySelectorAll("figure")];
+    trk.style.transition = "none"; trk.style.transform = "translateX(0)";
+    if (c) trk.dataset.parado = "1"; else delete trk.dataset.parado;
+    let vis = 0;
+    figs.forEach(f => { const clone = f.getAttribute("aria-hidden") === "true"; f.hidden = !!c && (clone || f.dataset.c !== c); if (!f.hidden) vis++; });
+    document.getElementById("lfotos").hidden = !vis;
+  };
   const draw = () => {
     const terms = termos(q.value);
-    const pool = L.filter(x => cat === "todos" || x.c === cat);
+    fotos(cat);
+    if (!cat && !terms.length) { lx.hidden = true; cnt.textContent = ""; list.innerHTML = `<div class="lpick">Toque em <b>Carro</b>, <b>Caminhão e diesel</b>, <b>Moto</b>, <b>Câmbio</b> ou <b>Radiador, freio e outros</b> para ver os óleos e os preços.</div>`; return; }
+    const pool = L.filter(x => !cat || x.c === cat);
     let hits = pool.filter(x => terms.every(t => hit(t, x))), perto = false;
     if (!hits.length && terms.length > 1) {
       const sc = pool.map(x => [x, terms.filter(t => hit(t, x)).length]), best = Math.max(0, ...sc.map(s => s[1]));
@@ -398,15 +435,76 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
     list.innerHTML = cats.map(c => {
       const g = hits.filter(x => x.c === c.id);
       if (!g.length) return "";
-      return `<div class="lgrp" style="--c:${c.c}"><h3><i></i>${c.t}</h3><div class="lrows">` + g.map(x => `<div class="lr"><div><b>${x.n}</b><small>${x.d}</small></div><div class="p"><em>R$</em>${brl(x.p)}</div></div>`).join("") + `</div></div>`;
+      return `<div class="lgrp" style="--c:${c.c}"><h3><i></i>${c.t}</h3><div class="lrows">` + g.map(x => `<div class="lr"><span class="lth">${x.f ? `<img src="${x.f}" alt="" loading="lazy">` : `<i aria-hidden="true">foto<br>em breve</i>`}</span><div class="ln"><b>${x.n}</b><small>${x.d}</small></div><div class="p"><em>R$</em>${brl(x.p)}</div></div>`).join("") + `</div></div>`;
     }).join("");
   };
   q.addEventListener("input", draw);
   lx.addEventListener("click", () => { q.value = ""; draw(); q.focus(); });
-  bar.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; bar.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", String(o === b))); draw(); });
+  bar.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = cat === b.dataset.c ? null : b.dataset.c; bar.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", String(o.dataset.c === cat))); draw(); });
   draw();
 }
 </script>
+
+<style>
+.dest{background:var(--bg)}
+.car{position:relative}
+.cv{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:22px}
+.cv::-webkit-scrollbar{display:none}
+.cc{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);background:#0b0c0e;color:#eef1f4;border-radius:22px;overflow:hidden;cursor:pointer;text-align:left;border:0;padding:0;font:inherit}
+.cc .ci{position:relative;min-height:260px;background:#16191d}
+.cc .ci img,.cc .ci svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cc .ct{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;justify-content:center;gap:10px}
+.cc .ck{font-weight:700;font-size:15px;color:#ff5468}
+.cc:nth-child(even) .ck{color:#3dbcf2}
+.cc h3{margin:0;font:italic 900 clamp(24px,3vw,32px)/1.08 Barlow,sans-serif;color:#fff}
+.cc p{margin:0;color:#c4cad1;font-size:16px}
+.cc .cb{align-self:flex-start;margin-top:8px;background:var(--red);color:#fff;border-radius:10px;padding:10px 16px;font:700 16px Barlow,sans-serif}
+.cnav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
+.cnav button.ar{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-size:22px;cursor:pointer}
+.dots{display:flex;gap:8px}
+.dots button{width:12px;height:12px;padding:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
+.dots button[aria-current=true]{background:var(--red);width:28px;border-radius:6px}
+.prog{height:3px;background:var(--line);border-radius:2px;margin-top:12px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--red)}
+.cc .cred{position:absolute;right:8px;bottom:6px;font-size:11px;color:#fff;background:#0008;padding:2px 6px;border-radius:6px}
+@media(max-width:760px){.cc{grid-template-columns:minmax(0,1fr)}.cc .ci{min-height:200px}}
+.painel{position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;padding-top:0}
+.painel[hidden]{display:none!important}
+.pbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) max(5vw,16px) 10px;background:#0b0c0e;color:#fff;border-bottom:1px solid #262a30;margin:calc(-1 * clamp(40px,6vw,88px)) calc(-1 * max(5vw,16px)) 40px}
+.pbar b{font:italic 900 20px Barlow,sans-serif}
+.pfx{width:44px;height:44px;border-radius:50%;border:0;background:#262a30;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+html.trava{overflow:hidden}
+</style>
+<section class="band dest" id="destaques"><div class="wrap">
+  <div class="tag">Fique por dentro</div>
+  <h2>Destaques do posto</h2>
+  <div class="car" id="car" aria-roledescription="carrossel" aria-label="Destaques do posto">
+    <div class="cv" id="cv">
+      <button class="cc" type="button" data-abre="qualidade" aria-label="Análise dos combustíveis: ver tudo">
+        <span class="ci"><img src="dest-tubos.jpg" alt="Tubos de ensaio coloridos num suporte de madeira" loading="lazy"><small class="cred">Foto: Vedrana Filipović / Unsplash</small></span>
+        <span class="ct"><span class="ck">Qualidade</span><h3>Testamos cada carga antes de descarregar</h3><p>Teste da proveta, 32% de etanol (E32) e seus direitos na hora de abastecer.</p><span class="cb">Ver a análise completa</span></span>
+      </button>
+      <button class="cc" type="button" data-abre="historia" aria-label="A construção do posto: ver todas as fotos">
+        <span class="ci"><img src="2019-02-25-cobertura-concluida.jpg" alt="" loading="lazy"></span>
+        <span class="ct"><span class="ck">Nossa história</span><h3>A construção do posto</h3><p>Do terreno de terra vermelha ao posto na MGC-383, em 8 fotos da obra.</p><span class="cb">Ver todas as fotos</span></span>
+      </button>
+      <button class="cc" type="button" data-abre="n-e32" aria-label="Notícia ANP: gasolina com 32% de etanol. Ver mais">
+        <span class="ci"><img src="dest-cana.jpg" alt="Feixe de cana-de-açúcar cortada" loading="lazy"><small class="cred">Foto: Victoria Priessnitz / Unsplash</small></span>
+        <span class="ct"><span class="ck">Notícia ANP</span><h3>Gasolina agora tem 32% de etanol</h3><p>A mistura E32 vale desde 1º de agosto de 2026, por 180 dias.</p><span class="cb">Saiba mais</span></span>
+      </button>
+      <button class="cc" type="button" data-abre="n-adult" aria-label="Cuidados: sinais de combustível adulterado. Ver mais">
+        <span class="ci"><img src="dest-empurrando.jpg" alt="Amigos empurrando um carro parado na beira da estrada" loading="lazy"><small class="cred">Foto: Isaac Berrocal / Unsplash</small></span>
+        <span class="ct"><span class="ck">Cuidados</span><h3>Sinais de combustível adulterado</h3><p>Consumo maior, perda de força e falhas no motor: saiba o que fazer.</p><span class="cb">Ver os cuidados</span></span>
+      </button>
+      <button class="cc" type="button" data-abre="n-app" aria-label="Curiosidade: confira o posto no app da ANP. Ver mais">
+        <span class="ci"><img src="dest-app.jpg" alt="Motorista sorrindo olhando o celular dentro do carro" loading="lazy"><small class="cred">Foto: Vitaly Gariev / Unsplash</small></span>
+        <span class="ct"><span class="ck">Curiosidade</span><h3>Confira o posto no app da ANP</h3><p>O app ANP com VC – Postos mostra se o posto é autorizado e o histórico de fiscalizações.</p><span class="cb">Saiba mais</span></span>
+      </button>
+    </div>
+    <div class="prog" aria-hidden="true"><i id="cprog"></i></div>
+    <div class="cnav"><button class="ar" type="button" id="cprev" aria-label="Anterior">‹</button><div class="dots" id="cdots"></div><button class="ar" type="button" id="cnext" aria-label="Próximo">›</button></div>
+  </div>
+</div></section>
 
 <style>
 .qual{background:#0b0c0e;color:#eef1f4}
@@ -437,7 +535,7 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
 .soon{margin-top:28px;border:2px dashed #3a4048;border-radius:16px;padding:18px 22px;color:#c4cad1}
 @media(max-width:860px){.qgrid{grid-template-columns:minmax(0,1fr)}.proveta{position:static;max-width:420px}}
 </style>
-<section class="band qual" id="qualidade"><div class="wrap">
+<section class="band qual painel" id="qualidade" role="dialog" aria-modal="true" aria-label="Análise dos combustíveis" hidden><div class="pbar"><b>Análise dos combustíveis</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
   <div class="tag">Qualidade</div>
   <h2>Testamos cada carga antes de descarregar</h2>
   <p class="lead">Combustível fora da norma da ANP é recusado e volta com o caminhão.</p>
@@ -614,6 +712,60 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
 }
 </script>
 <style>
+.nota{background:#0b0c0e;color:#eef1f4}
+.nota .wrap{max-width:760px}
+.nota h2{color:#fff}
+.nota .lead{color:#a7aeb7}
+.nota .tag{color:#ff5468}
+.nota ul{margin:0 0 24px;padding-left:22px;font-size:17px;line-height:1.6}
+.nota li{margin-bottom:8px}
+.nota .fonte{border-top:1px solid #262a30;padding-top:16px;color:#a7aeb7;font-size:15px}
+.nota .fonte a{color:#3dbcf2;overflow-wrap:anywhere}
+</style>
+<section class="band nota painel" id="n-e32" role="dialog" aria-modal="true" aria-label="Gasolina com 32% de etanol" hidden><div class="pbar"><b>Notícia ANP</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
+  <div class="tag">Notícia ANP</div>
+  <h2>Gasolina agora tem 32% de etanol</h2>
+  <p class="lead">Desde 1º de agosto de 2026, toda gasolina comum vendida no Brasil leva 32% de etanol anidro (antes eram 30%).</p>
+  <ul>
+    <li>A mistura se chama <b>E32</b> e foi aprovada pelo Conselho Nacional de Política Energética.</li>
+    <li>É uma medida temporária, de <b>180 dias</b>, que pode ser prorrogada uma vez pelo mesmo prazo.</li>
+    <li>No nosso teste da proveta, a gasolina dentro da norma dá de <b>31% a 33%</b> de etanol.</li>
+    <li>Testamos cada carga antes de descarregar. Você pode pedir o teste na hora.</li>
+  </ul>
+  <p class="fonte">Atualizado em 08/12/2026. Fonte: <a href="https://www.noticiasagricolas.com.br/noticias/biocombustivel/425811-mistura-de-etanol-na-gasolina-sobe-para-32-e-nova-regra-ja-esta-em-vigor-em-todo-o-brasil.html">Notícias Agrícolas / Reuters</a></p>
+</div></section>
+<section class="band nota painel" id="n-adult" role="dialog" aria-modal="true" aria-label="Sinais de combustível adulterado" hidden><div class="pbar"><b>Cuidados</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
+  <div class="tag">Cuidados</div>
+  <h2>Sinais de combustível adulterado</h2>
+  <p class="lead">Segundo a ANP, mudanças no jeito do carro andar podem indicar combustível fora da norma.</p>
+  <ul>
+    <li><b>O carro passa a gastar mais</b> combustível do que o normal.</li>
+    <li><b>Perde força</b>, principalmente em subidas e retomadas.</li>
+    <li><b>Falha, engasga</b> ou demora para pegar.</li>
+  </ul>
+  <h3>O que fazer</h3>
+  <ul>
+    <li>Peça o <b>teste do combustível na hora</b>: é seu direito em qualquer posto.</li>
+    <li>Guarde a <b>nota fiscal</b> do abastecimento.</li>
+    <li>Procure um mecânico de confiança e não continue rodando com o tanque suspeito.</li>
+    <li>Denuncie à <b>ANP</b>: ligação gratuita 0800 970 0267.</li>
+  </ul>
+  <p class="fonte">Atualizado em 08/12/2026. Fonte: <a href="https://www.infomoney.com.br/consumo/como-saber-se-o-combustivel-esta-adulterado-e-como-ser-ressarcido-confira/">InfoMoney, com informações da ANP</a></p>
+</div></section>
+<section class="band nota painel" id="n-app" role="dialog" aria-modal="true" aria-label="Confira o posto no app da ANP" hidden><div class="pbar"><b>Curiosidade</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
+  <div class="tag">Curiosidade</div>
+  <h2>Confira o posto no app da ANP</h2>
+  <p class="lead">A ANP tem um aplicativo gratuito para o motorista conferir os postos antes de abastecer.</p>
+  <ul>
+    <li>O <b>ANP com VC – Postos</b> mostra se o posto é <b>autorizado</b> pela ANP.</li>
+    <li>Mostra também o <b>histórico de fiscalizações</b> do posto.</li>
+    <li>Pelo app ou pelo 0800 970 0267 dá para fazer denúncias à ANP.</li>
+    <li>Confira o Posto Rota 383 também: transparência é com a gente.</li>
+  </ul>
+  <p class="fonte">Atualizado em 08/12/2026. Saiba mais na página do app: <a href="https://www.gov.br/anp/pt-br/centrais-de-conteudo/aplicativos/anp-com-vc-postos">gov.br/anp</a></p>
+</div></section>
+
+<style>
 .hist{background:var(--soft)}
 .tl{list-style:none;margin:0;padding:0 0 0 28px;position:relative;display:grid;gap:36px}
 .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:4px;background:linear-gradient(var(--red),var(--blue));border-radius:2px}
@@ -629,11 +781,11 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
 .hist .vertodas{margin-top:32px}
 @media(max-width:760px){.tl li{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band hist" id="historia"><div class="wrap">
+<section class="band hist painel" id="historia" role="dialog" aria-modal="true" aria-label="A construção do posto" hidden><div class="pbar"><b>A construção do posto</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
   <div class="tag">Nossa história</div>
   <h2>A construção do posto</h2>
   <p class="lead">Do terreno de terra vermelha ao posto na MGC-383.</p>
-  <ol class="tl curto" id="tl">
+  <ol class="tl" id="tl">
     <li><div><time datetime="2019-04-01">1º de abril de 2019</time><h3>Últimos detalhes para a pista</h3><p>A armação de ferro do piso da pista está toda montada sob a cobertura, com as fôrmas e as guias no lugar. A equipe finaliza os últimos detalhes antes da concretagem.</p></div><figure><img width="600" height="571" src="2019-04-01-ultimos-detalhes-pista.jpg" alt="Armação de ferro do piso da pista de abastecimento montada sob a cobertura metálica, com trabalhador ajustando a estrutura, prédio do posto à direita e eucaliptos ao fundo" loading="lazy"></figure></li>
     <li><div><time datetime="2019-03-27">27 de março de 2019</time><h3>Preparando o piso da pista</h3><p>Debaixo da cobertura, as fôrmas de madeira e a base do piso da pista de abastecimento estão montadas, prontas para a concretagem. O prédio central já está levantado e o terreno em volta, nivelado.</p></div><figure><img width="720" height="337" src="2019-03-27-piso-da-pista.jpg" alt="Pista de abastecimento em obra sob a cobertura metálica, com fôrmas de madeira e base do piso montadas, prédio central de alvenaria ao fundo e eucaliptos no horizonte" loading="lazy"></figure></li>
     <li><div><time datetime="2019-03-12">12 de março de 2019</time><h3>Armação da laje sobre os tanques</h3><p>A malha de ferro da laje que cobre os tanques está montada, com as bocas de visita das câmaras já posicionadas, aguardando a concretagem. Ao fundo, o prédio e a cobertura metálica.</p></div><figure><img width="720" height="416" src="2019-03-12-laje-tanques.jpg" alt="Malha de ferro da laje sobre os tanques, com as bocas circulares das câmaras, e a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
@@ -643,8 +795,6 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
     <li><div><time>2019 · data a confirmar</time><h3>Tanques instalados</h3><p>Os tanques de combustível são colocados na vala, antes de serem cobertos.</p></div><figure><img width="720" height="402" src="2019-tanques-instalados.jpg" alt="Três tanques de combustível azuis instalados na vala durante a obra do posto" loading="lazy"></figure></li>
     <li><div><time datetime="2019-01-16">16 de janeiro de 2019</time><h3>Canaletas de drenagem</h3><p>Início das obras das canaletas para a drenagem do terreno.</p></div><figure><img width="720" height="285" src="2019-01-16-canaletas-drenagem.jpg" alt="Vala aberta no terreno para as canaletas de drenagem" loading="lazy"></figure></li>
   </ol>
-  <button class="btn b-line vertodas" type="button" id="tlBtn" aria-controls="tl" aria-expanded="false">Ver todas as fotos da obra (8)</button>
-  <script>{const t=document.getElementById('tl'),b=document.getElementById('tlBtn');b.addEventListener('click',()=>{const c=t.classList.toggle('curto');b.setAttribute('aria-expanded',String(!c));b.textContent=c?'Ver todas as fotos da obra (8)':'Mostrar menos';if(c)t.scrollIntoView({block:'start'});});}</script>
 </div></section>
 
 <style>
@@ -890,5 +1040,59 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   });
 }
 </script>
-</body></html>
+<script>
+{
+  const cv=document.getElementById("cv"),cards=[...cv.children],dots=document.getElementById("cdots"),prog=document.getElementById("cprog");
+  const PAUSA=15000;let i=0,t0=0,raf=0,parado=false;
+  dots.innerHTML=cards.map((c,k)=>`<button type="button" aria-label="Destaque ${k+1} de ${cards.length}"></button>`).join("");
+  const db=[...dots.children];
+  function marca(){db.forEach((d,k)=>d.setAttribute("aria-current",k===i?"true":"false"))}
+  function vai(k){i=(k+cards.length)%cards.length;cv.scrollTo({left:cards[i].offsetLeft-cv.offsetLeft,behavior:"smooth"});marca();t0=performance.now()}
+  function tick(now){if(!parado&&!document.hidden){const p=Math.min(1,(now-t0)/PAUSA);prog.style.width=(p*100)+"%";if(p>=1)vai(i+1)}else{t0=now-(parseFloat(prog.style.width)||0)/100*PAUSA}raf=requestAnimationFrame(tick)}
+  db.forEach((d,k)=>d.onclick=()=>vai(k));
+  document.getElementById("cprev").onclick=()=>vai(i-1);
+  document.getElementById("cnext").onclick=()=>vai(i+1);
+  let st;cv.addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{const k=Math.round(cv.scrollLeft/cv.clientWidth);if(k!==i){i=k;marca();t0=performance.now()}},120)},{passive:true});
+  const car=document.getElementById("car");
+  car.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")parado=true});
+  car.addEventListener("pointerleave",()=>{parado=false});
+  car.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")vai(i-1);if(e.key==="ArrowRight")vai(i+1)});
+  marca();t0=performance.now();raf=requestAnimationFrame(tick);
+
+  // Paineis que abrem ao tocar no cartao
+  let aberto=null;
+  function abre(id){const p=document.getElementById(id);if(!p)return;if(aberto)aberto.hidden=true;p.hidden=false;p.scrollTop=0;aberto=p;parado=true;document.documentElement.classList.add("trava");p.querySelector("[data-fecha]").focus()}
+  function fecha(){if(!aberto)return;aberto.hidden=true;aberto=null;parado=false;document.documentElement.classList.remove("trava");if(PAIN.includes(location.hash.slice(1)))history.replaceState(null,"","#destaques");cards[i].focus({preventScroll:true})}
+  cards.forEach(c=>c.addEventListener("click",()=>abre(c.dataset.abre)));
+  document.querySelectorAll("[data-fecha]").forEach(b=>b.onclick=fecha);
+  addEventListener("keydown",e=>{if(e.key==="Escape")fecha()});
+  const PAIN=["qualidade","historia","n-e32","n-adult","n-app"];function porHash(){const h=location.hash.slice(1);if(PAIN.includes(h))abre(h)}
+  addEventListener("hashchange",porHash);porHash();
+}
+</script>
+<div class="inst" id="inst" role="dialog" aria-label="Instalar o app do Posto Rota 383">
+  <img src="icon-192.png" alt="">
+  <div class="t"><b>Instale o app do Posto</b>Ícone na tela inicial, abre direto e rápido.
+    <span class="ios">No iPhone: toque em <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg> Compartilhar e depois em <b style="display:inline;font-size:14px">Adicionar à Tela de Início</b>.</span></div>
+  <button class="ok" id="instOk" type="button">Instalar</button>
+  <button class="x" id="instX" type="button" aria-label="Fechar">×</button>
+</div>
+<script>
+(function(){
+  var K="rota383-inst-visto", box=document.getElementById("inst"), ev=null;
+  function visto(){try{return localStorage.getItem(K)}catch(e){return null}}
+  function marca(){try{localStorage.setItem(K,"1")}catch(e){}}
+  function some(){box.classList.remove("on");marca()}
+  var instalado=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+  if(location.hash==="#instalar"){box.classList.add("on");if(!ev)box.classList.add("ios-on")}
+  if(instalado||visto())return;
+  addEventListener("beforeinstallprompt",function(e){e.preventDefault();ev=e;setTimeout(function(){box.classList.add("on")},1500)});
+  var ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  if(ios){box.classList.add("ios-on");setTimeout(function(){box.classList.add("on")},1500)}
+  document.getElementById("instOk").onclick=function(){if(!ev)return;ev.prompt();ev.userChoice.finally(function(){ev=null;some()})};
+  document.getElementById("instX").onclick=some;
+  addEventListener("appinstalled",some);
+})();
+</script>
 </body></html>
