@@ -289,24 +289,30 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
     orig.forEach(function(f){var c=f.cloneNode(true);c.setAttribute('aria-hidden','true');trk.appendChild(c);});
     var MOVE=1400, STOP=900, i=0, busy=false, hold=false;
     function step(){return trk.children[1].offsetLeft-trk.children[0].offsetLeft;}
+    var guard=0;
+    function fim(){
+      clearTimeout(guard);
+      if(i>=n){i=0;trk.style.transition='none';trk.style.transform='translateX(0)';void trk.offsetWidth;}
+      busy=false;
+    }
     function go(){
-      if(hold||busy) return;
+      if(hold||busy||document.hidden) return;
       busy=true; i++;
       trk.style.transition='transform '+MOVE+'ms ease-in-out';
       trk.style.transform='translateX('+(-i*step())+'px)';
+      // Segurança: se o movimento for interrompido (rolagem no celular, aba escondida), destrava sozinho.
+      clearTimeout(guard); guard=setTimeout(fim, MOVE+400);
     }
-    trk.addEventListener('transitionend',function(){
-      if(i>=n){i=0;trk.style.transition='none';trk.style.transform='translateX(0)';void trk.offsetWidth;}
-      busy=false;
-    });
+    trk.addEventListener('transitionend',fim);
+    trk.addEventListener('transitioncancel',fim);
     var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
     if(red){box.style.overflowX='auto';[].slice.call(trk.children,n).forEach(function(c){c.remove();});return;}
     setInterval(go, MOVE+STOP);
-    box.addEventListener('mouseenter',function(){hold=true;});
-    box.addEventListener('mouseleave',function(){hold=false;});
+    box.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hold=true;});
+    box.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')hold=false;});
     box.addEventListener('touchstart',function(){hold=true;},{passive:true});
     box.addEventListener('touchend',function(){setTimeout(function(){hold=false;},1500);},{passive:true});
-    window.addEventListener('resize',function(){trk.style.transition='none';trk.style.transform='translateX('+(-i*step())+'px)';});
+    window.addEventListener('resize',function(){clearTimeout(guard);if(i>=n)i=0;trk.style.transition='none';trk.style.transform='translateX('+(-i*step())+'px)';busy=false;});
   })();
   </script>
   <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="lq" placeholder="Buscar produto…" aria-label="Buscar lubrificante pelo nome" autocomplete="off"><button type="button" class="x" id="lx" aria-label="Limpar busca" hidden>×</button></div>
