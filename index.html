@@ -60,9 +60,10 @@ h3{font-size:21px;font-weight:800}
 @media(max-width:900px){.top nav{display:none}.top .cadbtn{display:inline-flex}.top .wrap{gap:10px}}
 @media(max-width:560px){.b-radio .rtx{display:none}.b-radio{padding:0 12px}}
 @media(max-width:440px){.brand{font-size:18px;gap:7px}.brand i b{width:6px;height:20px}.top .btn{padding:0 12px;font-size:14px;min-height:40px}}
-.hamb{flex:none;width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;margin-right:-10px}
+.hamb{flex:none;min-width:44px;padding:3px 7px 5px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);display:flex;flex-direction:column;align-items:center;cursor:pointer;margin-right:-10px}
+.hamb small{font:700 10.5px/1 Barlow,sans-serif;white-space:nowrap}
 .hamb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.hamb span{display:block;width:20px;height:3px;border-radius:2px;background:currentColor;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}
+.hamb span{display:block;width:20px;height:3px;border-radius:2px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor;margin:9px 0 9px}
 .mapa-bg{position:fixed;inset:0;background:#0008;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
 .mapa{position:fixed;top:0;left:0;bottom:0;width:min(86vw,340px);z-index:41;background:var(--bg);border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .28s ease;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 14px) 0 18px;overflow-y:auto;box-shadow:6px 0 30px #0004}
 body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events:auto}
@@ -78,7 +79,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 @media(prefers-reduced-motion:reduce){.mapa,.mapa-bg{transition:none}}
 </style>
 <header class="top"><div class="wrap">
-  <button class="hamb" type="button" id="mapaBtn" aria-label="Abrir mapa do site" aria-expanded="false" aria-controls="mapa"><span></span></button>
+  <button class="hamb" type="button" id="mapaBtn" aria-label="Abrir mapa do site" aria-expanded="false" aria-controls="mapa"><span></span><small>Mapa do site</small></button>
   <span class="brand" aria-hidden="true"></span>
   <nav><a href="#precos">Preços</a><a href="#lubrificantes">Lubrificantes</a><a href="#qualidade">Qualidade</a><a href="#servicos">Serviços</a><a href="#calculadora">Calculadora</a><a href="#historia">Nossa história</a><a href="#localizacao">Localização</a><a href="#cadastro">Cadastro</a><a href="#trabalhe">Trabalhe conosco</a><a href="#contato">Contato</a></nav>
   <a class="btn b-line cadbtn" href="#cadastro">Cadastro</a>
