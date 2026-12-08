@@ -1102,14 +1102,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 <script>
 (function(){
-  var K="rota383-inst-visto", box=document.getElementById("inst"), ev=null;
-  function visto(){try{return localStorage.getItem(K)}catch(e){return null}}
-  function marca(){try{localStorage.setItem(K,"1")}catch(e){}}
-  function some(){box.classList.remove("on");marca()}
+  // Pergunta se quer instalar TODA vez que o site é aberto e o app ainda não está instalado.
+  var box=document.getElementById("inst"), ev=null;
+  try{localStorage.removeItem("rota383-inst-visto")}catch(e){}
+  function some(){box.classList.remove("on")}
   var instalado=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
   if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
   if(location.hash==="#instalar"){box.classList.add("on");if(!ev)box.classList.add("ios-on")}
-  if(instalado||visto())return;
+  if(instalado)return;
   addEventListener("beforeinstallprompt",function(e){e.preventDefault();ev=e;setTimeout(function(){box.classList.add("on")},1500)});
   var ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
   if(ios){box.classList.add("ios-on");setTimeout(function(){box.classList.add("on")},1500)}
