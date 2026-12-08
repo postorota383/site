@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
@@ -281,6 +282,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 .lr .ln{flex:1;min-width:0}
 .lth{flex:none;width:56px;height:56px;border-radius:10px;overflow:hidden;background:var(--soft);display:grid;place-items:center}
 .lth img{width:100%;height:100%;object-fit:cover}
+.lth i.falta{color:#fff;background:var(--red);width:100%;height:100%;display:grid;place-items:center;font-weight:700;font-size:11px}
 .lth i{font-style:normal;font-size:10px;line-height:1.15;color:var(--mute);text-align:center}
 .lpick{border:2px dashed var(--line);border-radius:14px;padding:18px 20px;color:var(--mute);font-size:16px;margin-top:6px}
 .lfotos[hidden],.lfotos figure[hidden]{display:none}
@@ -300,9 +302,29 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
   <h2>Óleos e fluidos: ache o seu</h2>
   <p class="lead">Escolha para que é o óleo e veja só os produtos daquele tipo. Ou digite a marca ou a viscosidade, como <b>Mobil</b> ou <b>5W30</b>.</p>
   <div class="lfotos" id="lfotos" aria-label="Fotos de lubrificantes vendidos no posto"><div class="ltrk" id="ltrk">
-    <figure data-c="diesel"><img src="lub-lubrax.jpg" alt="Dois frascos de 1 litro de Lubrax 15W-40 para motores a diesel: Extra Turbo e Top Turbo" loading="lazy"><figcaption>Lubrax 15W-40 · Diesel</figcaption></figure>
-    <figure data-c="carro"><img src="lub-elaion-ypf.jpg" alt="Três frascos YPF Elaion: F50J 5W-30, F50 5W-40 e F30 15W-40" loading="lazy"><figcaption>YPF Elaion</figcaption></figure>
-    <figure data-c="moto"><img src="lub-mobil-supermoto.jpg" alt="Frasco de 1 litro de Mobil Super Moto 20W-50 4T mineral" loading="lazy" style="object-position:50% 45%"><figcaption>Mobil Super Moto · 20W-50</figcaption></figure>
+    <figure data-c="carro"><img src="lub-mobil-super-10w40.jpg" alt="Frasco de Mobil Super 10W-40" loading="lazy"><figcaption>Mobil Super 10W-40</figcaption></figure>
+    <figure data-c="carro"><img src="lub-mobil-super-15w40.jpg" alt="Frasco de Mobil Super 15W-40" loading="lazy"><figcaption>Mobil Super 15W-40</figcaption></figure>
+    <figure data-c="carro"><img src="lub-mobil-super-5w40.jpg" alt="Frasco de Mobil Super 5W-40" loading="lazy"><figcaption>Mobil Super 5W-40</figcaption></figure>
+    <figure data-c="carro"><img src="lub-mobil-super-5w30.jpg" alt="Frasco de Mobil Super 5W-30" loading="lazy"><figcaption>Mobil Super 5W-30</figcaption></figure>
+    <figure data-c="carro"><img src="lub-castrol-magnatec-5w30.jpg" alt="Frasco de Castrol Magnatec 5W-30" loading="lazy"><figcaption>Castrol Magnatec 5W-30</figcaption></figure>
+    <figure data-c="carro"><img src="lub-elaion-auro-5w30.jpg" alt="Frasco de YPF Elaion Auro 5W-30" loading="lazy"><figcaption>YPF Elaion Auro 5W-30</figcaption></figure>
+    <figure data-c="carro"><img src="lub-petronas-800-10w40.jpg" alt="Frasco de Petronas Syntium 800 10W-40" loading="lazy"><figcaption>Petronas Syntium 800 10W-40</figcaption></figure>
+    <figure data-c="carro"><img src="lub-petronas-300-20w50.jpg" alt="Frasco de Petronas Syntium 300 20W-50" loading="lazy"><figcaption>Petronas Syntium 300 20W-50</figcaption></figure>
+    <figure data-c="diesel"><img src="lub-lubrax-topturbo-1l.jpg" alt="Frasco de Lubrax Top Turbo 15W-40 · 1 L" loading="lazy"><figcaption>Lubrax Top Turbo 15W-40 · 1 L</figcaption></figure>
+    <figure data-c="diesel"><img src="lub-lubrax-topturbo-4l.jpg" alt="Frasco de Lubrax Top Turbo 15W-40 · 4 L" loading="lazy"><figcaption>Lubrax Top Turbo 15W-40 · 4 L</figcaption></figure>
+    <figure data-c="diesel"><img src="lub-aditivo-diesel.jpg" alt="Frasco de Aditivo diesel Roll Truck" loading="lazy"><figcaption>Aditivo diesel Roll Truck</figcaption></figure>
+    <figure data-c="moto"><img src="lub-mobil-supermoto-10w30.jpg" alt="Frasco de Mobil Super Moto 10W-30" loading="lazy"><figcaption>Mobil Super Moto 10W-30</figcaption></figure>
+    <figure data-c="moto"><img src="lub-mobil-supermoto-20w50.jpg" alt="Frasco de Mobil Super Moto 20W-50" loading="lazy"><figcaption>Mobil Super Moto 20W-50</figcaption></figure>
+    <figure data-c="moto"><img src="lub-lubrax-moto-10w30.jpg" alt="Frasco de Lubrax Moto 4T 10W-30" loading="lazy"><figcaption>Lubrax Moto 4T 10W-30</figcaption></figure>
+    <figure data-c="moto"><img src="lub-castrol-2t.jpg" alt="Frasco de Castrol 2T" loading="lazy"><figcaption>Castrol 2T</figcaption></figure>
+    <figure data-c="cambio"><img src="lub-lubrax-trm-90.jpg" alt="Frasco de Lubrax TRM 90 · GL-5" loading="lazy"><figcaption>Lubrax TRM 90 · GL-5</figcaption></figure>
+    <figure data-c="outros"><img src="lub-paraflu-concentrado.jpg" alt="Frasco de Paraflu concentrado" loading="lazy"><figcaption>Paraflu concentrado</figcaption></figure>
+    <figure data-c="outros"><img src="lub-paraflu-pronto.jpg" alt="Frasco de Paraflu Ecoflu pronto para usar" loading="lazy"><figcaption>Paraflu Ecoflu pronto para usar</figcaption></figure>
+    <figure data-c="outros"><img src="lub-dot3.jpg" alt="Frasco de Fluido de freio DOT 3" loading="lazy"><figcaption>Fluido de freio DOT 3</figcaption></figure>
+    <figure data-c="outros"><img src="lub-dot4.jpg" alt="Frasco de Fluido de freio DOT 4" loading="lazy"><figcaption>Fluido de freio DOT 4</figcaption></figure>
+    <figure data-c="outros"><img src="lub-agua-desmineralizada.jpg" alt="Frasco de Água desmineralizada" loading="lazy"><figcaption>Água desmineralizada</figcaption></figure>
+    <figure data-c="outros"><img src="lub-desengripante.jpg" alt="Frasco de Desengripante Tecbril" loading="lazy"><figcaption>Desengripante Tecbril</figcaption></figure>
+    <figure data-c="outros"><img src="lub-galao-5l.jpg" alt="Galão vazio de 5 litros para combustível" loading="lazy"><figcaption>Galão vazio · 5 L</figcaption></figure>
     <figure data-c="cambio"><img src="lub-fta.jpg" alt="Frasco de 1 litro do fluido Uni FTA Ingrax, Tipo A Sufixo A" loading="lazy"><figcaption>Fluido FTA Uni · Ingrax</figcaption></figure>
     <figure data-c="moto"><img src="lub-motul-5100.jpg" alt="Frasco de 1 litro de Motul 5100 4T 15W-50 para motos" loading="lazy" style="object-position:50% 40%"><figcaption>Motul 5100 4T · 15W-50</figcaption></figure>
   </div></div>
@@ -345,7 +367,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
   <div class="cats" id="lcats" role="group" aria-label="Categoria"></div>
   <p class="cnt" id="lcnt" aria-live="polite"></p>
   <div id="llist"></div>
-  <p class="note"><b>Tabela atualizada em 06/12/2026.</b> Preço por unidade. Confirme no balcão ou pelo WhatsApp (31) 97332-8583.</p>
+  <p class="note"><b>Tabela atualizada em 08/12/2026.</b> Preço por unidade. Confirme no balcão ou pelo WhatsApp (31) 97332-8583.</p>
 </div></section>
 <script>
 {
@@ -358,41 +380,42 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
     {id:"outros", t:"Radiador, freio e outros", c:"#1fae5b"}
   ];
   const L = [
-    {n:"Lubrax 15W40", d:"1 litro", c:"carro", p:50},
-    {n:"Lubrax 20W50", d:"1 litro", c:"carro", p:50},
-    {n:"Elaion 20W50", d:"1 litro", c:"carro", p:50, f:"lub-elaion-ypf.jpg"},
-    {n:"Elaion 10W40", d:"1 litro", c:"carro", p:50, f:"lub-elaion-ypf.jpg"},
-    {n:"Elaion 5W30", d:"1 litro", c:"carro", p:50, f:"lub-elaion-ypf.jpg"},
-    {n:"Mobil 15W40", d:"1 litro", c:"carro", p:60},
-    {n:"Mobil 10W40", d:"1 litro", c:"carro", p:60},
-    {n:"Mobil 5W40", d:"1 litro", c:"carro", p:60},
-    {n:"Mobil 5W30", d:"1 litro", c:"carro", p:60},
-    {n:"Castrol 5W40", d:"1 litro", c:"carro", p:60},
-    {n:"Castrol 5W30", d:"1 litro", c:"carro", p:60},
-    {n:"Selenia 15W40", d:"1 litro", c:"carro", p:50},
-    {n:"Selenia 5W40", d:"1 litro", c:"carro", p:50},
-    {n:"Petronas 20W50", d:"1 litro", c:"carro", p:50},
-    {n:"Petronas 10W40", d:"1 litro", c:"carro", p:50},
-    {n:"Petrobras 5W30", d:"1 litro", c:"carro", p:50},
-    {n:"Óleo 2T", d:"200 mL", c:"moto", p:25, k:"dois tempos"},
-    {n:"Óleo 2T", d:"500 mL", c:"moto", p:35, k:"dois tempos"},
+    {n:"Lubrax 15W40", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"Lubrax 20W50", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"Elaion 20W50", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"Elaion 10W40", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"YPF Elaion Auro 5W30", d:"1 litro · sintético", c:"carro", p:50, f:"lub-elaion-auro-5w30.jpg", k:"elaion"},
+    {n:"Mobil Super 15W40", d:"1 litro · semissintético · API SL", c:"carro", p:60, f:"lub-mobil-super-15w40.jpg"},
+    {n:"Mobil Super 10W40", d:"1 litro · semissintético · API SP", c:"carro", p:60, f:"lub-mobil-super-10w40.jpg"},
+    {n:"Mobil Super 5W40", d:"1 litro · sintético · API SN Plus", c:"carro", p:60, f:"lub-mobil-super-5w40.jpg"},
+    {n:"Mobil Super 5W30", d:"1 litro · sintético · API SQ", c:"carro", p:60, f:"lub-mobil-super-5w30.jpg"},
+    {n:"Castrol 5W40", d:"1 litro", c:"carro", p:60, falta:1},
+    {n:"Castrol Magnatec 5W30", d:"1 litro · 100% sintético", c:"carro", p:60, f:"lub-castrol-magnatec-5w30.jpg"},
+    {n:"Selenia 15W40", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"Selenia 5W40", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"Petronas Syntium 300 20W50", d:"1 litro · mineral · API SL", c:"carro", p:50, f:"lub-petronas-300-20w50.jpg"},
+    {n:"Petronas Syntium 800 10W40", d:"1 litro · semissintético · API SP", c:"carro", p:50, f:"lub-petronas-800-10w40.jpg"},
+    {n:"Petrobras 5W30", d:"1 litro", c:"carro", p:50, falta:1},
+    {n:"Castrol 2T", d:"200 mL · óleo 2 tempos", c:"moto", p:25, k:"dois tempos oleo 2t", f:"lub-castrol-2t.jpg"},
+    {n:"Óleo 2T", d:"500 mL", c:"moto", p:35, k:"dois tempos", falta:1},
     {n:"Motul 5100", d:"1 litro · 15W-50 · 4 tempos", c:"moto", p:77, k:"4 tempos", f:"lub-motul-5100.jpg"},
-    {n:"10W30 Moto", d:"1 litro", c:"moto", p:50, k:"4 tempos"},
-    {n:"20W50 Moto", d:"1 litro", c:"moto", p:50, k:"4 tempos"},
+    {n:"Mobil Super Moto 10W30", d:"1 litro · semissintético · 4 tempos", c:"moto", p:50, k:"4 tempos mx", f:"lub-mobil-supermoto-10w30.jpg"},
+    {n:"Mobil Super Moto 20W50", d:"1 litro · mineral · 4 tempos", c:"moto", p:50, k:"4 tempos 4t", f:"lub-mobil-supermoto-20w50.jpg"},
+    {n:"Lubrax Moto 4T 10W30", d:"1 litro · semissintético · 4 tempos", c:"moto", p:50, k:"4 tempos profissional", f:"lub-lubrax-moto-10w30.jpg"},
     {n:"Lubrax 15W40 Turbo", d:"1 litro", c:"diesel", p:60, k:"caminhao", f:"lub-lubrax.jpg"},
-    {n:"Top Turbo 15W40 Essencial", d:"1 litro", c:"diesel", p:60, k:"caminhao", f:"lub-lubrax.jpg"},
-    {n:"Top Turbo 15W40 Essencial", d:"4 litros", c:"diesel", p:210, k:"caminhao"},
+    {n:"Lubrax Top Turbo 15W40", d:"1 litro · mineral · API CI-4/SL", c:"diesel", p:60, k:"caminhao essencial", f:"lub-lubrax-topturbo-1l.jpg"},
+    {n:"Lubrax Top Turbo 15W40", d:"4 litros · mineral · API CI-4/SL", c:"diesel", p:210, k:"caminhao essencial galao", f:"lub-lubrax-topturbo-4l.jpg"},
     {n:"Elaion 5W30 Diesel", d:"1 litro", c:"diesel", p:60},
-    {n:"Aditivo diesel", d:"unidade", c:"diesel", p:23},
-    {n:"GLS 90", d:"1 litro", c:"cambio", p:50, k:"engrenagem diferencial cambio"},
+    {n:"Aditivo diesel Petroroll Roll Truck", d:"200 mL · estabilizador de diesel", c:"diesel", p:23, k:"aditivo caminhao trator", f:"lub-aditivo-diesel.jpg"},
+    {n:"Lubrax TRM 90 (GL-5)", d:"1 litro · mineral", c:"cambio", p:50, k:"gls gl5 engrenagem diferencial cambio", f:"lub-lubrax-trm-90.jpg"},
     {n:"ATF / FTA", d:"1 litro", c:"cambio", p:60, f:"lub-fta.jpg", k:"fluido cambio automatico transmissao direcao hidraulica uni ingrax"},
-    {n:"Paraflu concentrado", d:"unidade", c:"outros", p:30, k:"radiador arrefecimento aditivo"},
-    {n:"Paraflu pronto para uso", d:"unidade", c:"outros", p:25, k:"radiador arrefecimento aditivo"},
-    {n:"Fluido de freio DOT 3", d:"unidade", c:"outros", p:30, k:"dot3"},
-    {n:"Fluido de freio DOT 4", d:"unidade", c:"outros", p:30, k:"dot4"},
-    {n:"Água desmineralizada", d:"unidade", c:"outros", p:10, k:"radiador bateria"},
-    {n:"Desengripante", d:"unidade", c:"outros", p:20},
-    {n:"Galão vazio", d:"5 litros", c:"outros", p:22, k:"galao recipiente"}
+    {n:"Paraflu concentrado", d:"1 litro · orgânico long life", c:"outros", p:30, k:"radiador arrefecimento aditivo", f:"lub-paraflu-concentrado.jpg"},
+    {n:"Paraflu Ecoflu pronto para usar", d:"1 litro · orgânico long life", c:"outros", p:25, k:"radiador arrefecimento aditivo uso", f:"lub-paraflu-pronto.jpg"},
+    {n:"Fluido de freio DOT 3 Radnaq", d:"500 mL", c:"outros", p:30, k:"dot3", f:"lub-dot3.jpg"},
+    {n:"Fluido de freio DOT 4 Paraflu", d:"500 mL", c:"outros", p:30, k:"dot4", f:"lub-dot4.jpg"},
+    {n:"Água desmineralizada Super Água", d:"1 litro · baterias e radiadores", c:"outros", p:10, k:"radiador bateria agua", f:"lub-agua-desmineralizada.jpg"},
+    {n:"Desengripante Tecbril Bril Lub", d:"250 mL spray", c:"outros", p:20, k:"spray lubrificante", f:"lub-desengripante.jpg"},
+    {n:"Galão vazio", d:"5 litros", c:"outros", p:22, k:"galao recipiente", f:"lub-galao-5l.jpg"}
   ];
   // Busca: ignora acentos e palavras como "de" e "para", entende "2 tempos" = 2T, plural e pequenos erros de digitação.
   const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
@@ -435,7 +458,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
     list.innerHTML = cats.map(c => {
       const g = hits.filter(x => x.c === c.id);
       if (!g.length) return "";
-      return `<div class="lgrp" style="--c:${c.c}"><h3><i></i>${c.t}</h3><div class="lrows">` + g.map(x => `<div class="lr"><span class="lth">${x.f ? `<img src="${x.f}" alt="" loading="lazy">` : `<i aria-hidden="true">foto<br>em breve</i>`}</span><div class="ln"><b>${x.n}</b><small>${x.d}</small></div><div class="p"><em>R$</em>${brl(x.p)}</div></div>`).join("") + `</div></div>`;
+      return `<div class="lgrp" style="--c:${c.c}"><h3><i></i>${c.t}</h3><div class="lrows">` + g.map(x => `<div class="lr"><span class="lth">${x.falta ? `<i class="falta">Em<br>falta</i>` : x.f ? `<img src="${x.f}" alt="" loading="lazy">` : `<i aria-hidden="true">foto<br>em breve</i>`}</span><div class="ln"><b>${x.n}</b><small>${x.d}</small></div><div class="p"><em>R$</em>${brl(x.p)}</div></div>`).join("") + `</div></div>`;
     }).join("");
   };
   q.addEventListener("input", draw);
@@ -955,7 +978,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     {n:"Etanol", c:"#1fae5b", credito:4.40, avista:4.19},
     {n:"Diesel S10", c:"#f5b800", credito:7.43, avista:7.02},
     {n:"Diesel S500", c:"#8a1020", credito:7.14, avista:6.87},
-    {n:"Arla 32", c:"#5fc3ee", credito:null, avista:null}
+    {n:"Arla 32", c:"#5fc3ee", credito:3.50, avista:3.50}
   ];
   const num = v => v==null ? "—" : v.toFixed(2).replace(".", ",");
   const nomes = {pix:"no Pix", debito:"no débito", dinheiro:"no dinheiro", credito:"no cartão de crédito"};
@@ -1095,4 +1118,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   addEventListener("appinstalled",some);
 })();
 </script>
+</body></html>
+
 </body></html>
