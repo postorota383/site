@@ -119,6 +119,17 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .rhint{margin:-10px 0 22px;font-size:15px;color:var(--mute);max-width:44ch}
 .rhint a{color:var(--blue2);font-weight:700}
+/* Início no modelo Ipiranga: céu escuro, emblema e horário em cima, fachada embaixo */
+.band.hero{padding:clamp(36px,6vw,72px) 0 0;color:#fff;background:radial-gradient(1.5px 1.5px at 12% 18%,#fff9 50%,transparent 51%),radial-gradient(1px 1px at 28% 40%,#fff8 50%,transparent 51%),radial-gradient(1.5px 1.5px at 44% 12%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 63% 30%,#fff9 50%,transparent 51%),radial-gradient(1.5px 1.5px at 81% 16%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 90% 44%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 6% 52%,#fff6 50%,transparent 51%),linear-gradient(180deg,#07101e 0%,#0d1a2e 55%,#1b2338 100%)}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:none;gap:0}
+.hero .htxt{display:flex;flex-direction:column;align-items:center;padding-inline:16px;position:relative;z-index:2}
+.hero h1.hemb{margin:0 0 20px}
+.hero h1.hemb svg{height:clamp(200px,30vw,320px);filter:drop-shadow(0 10px 24px #0009)}
+.hero .status{background:#ffffff14;color:#fff;border:1px solid #ffffff2e;margin-bottom:10px;font-size:18px}
+.hero .hora{margin:0 0 clamp(8px,2vw,20px);color:#c9d3e0;font-size:18px}
+.hero .sidecol{width:100%;order:2}
+.hero .scene{aspect-ratio:auto;height:clamp(320px,52vw,640px);border-radius:0;background:transparent;margin-top:-40px}
+.hero .scene img{object-position:50% 62%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 28%);mask-image:linear-gradient(to bottom,transparent 0,#000 28%)}
 .scene{position:relative;aspect-ratio:4/3;border-radius:24px 24px 0 0;overflow:hidden;background:#050504}
 .scene svg{display:none}
 .scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block}
@@ -134,19 +145,17 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 @media(max-width:600px){.cta .btn{flex:1 1 100%}}
 </style>
 <section class="band hero" id="inicio"><div class="wrap">
-  <div>
-    <div class="tag">MGC-383 · km 18 · São Brás do Suaçuí, MG</div>
+  <div class="htxt">
     <h1 class="hemb"><span class="sr">Posto Rota 383</span><svg viewBox="0 0 400 460" width="261" height="300" aria-hidden="true"><defs><linearGradient id="rlMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f2"/><stop offset=".45" stop-color="#d2d2cf"/><stop offset=".7" stop-color="#e9e9e6"/><stop offset="1" stop-color="#a9aaa7"/></linearGradient><path id="rlEsc" d="M 64 36 C 120 24 168 30 200 56 C 232 30 280 24 336 36 C 344 62 358 76 376 82 C 362 130 356 170 366 222 C 378 300 320 372 200 426 C 80 372 22 300 34 222 C 44 170 38 130 24 82 C 42 76 56 62 64 36 Z"/><clipPath id="rlClip"><use href="#rlEsc" transform="translate(200 236) scale(.9) translate(-200 -236)"/></clipPath></defs><use href="#rlEsc" fill="url(#rlMetal)" stroke="#3a3a3a" stroke-width="10" stroke-linejoin="round"/><use href="#rlEsc" fill="none" stroke="#262626" stroke-width="4" stroke-linejoin="round" transform="translate(200 236) scale(.9) translate(-200 -236)"/><rect x="0" y="186" width="400" height="6" fill="#262626" clip-path="url(#rlClip)"/><g fill="#262626" font-family="'Libre Baskerville',Georgia,serif" font-weight="700" font-style="normal" text-anchor="middle"><text x="202" y="160" font-size="64" letter-spacing="5">ROTA</text><text x="200" y="330" font-size="124">383</text></g></svg></h1><script>(function(){var s=document.querySelector('.hemb svg');if(!s)return;var c=s.cloneNode(true);c.setAttribute('xmlns','http://www.w3.org/2000/svg');var l=document.createElement('link');l.rel='icon';l.type='image/svg+xml';l.href='data:image/svg+xml,'+encodeURIComponent(c.outerHTML);document.head.appendChild(l)})();</script>
-    <p class="sub band-ale">Bandeira ALE</p>
     <div class="status"><span class="dot" id="dot"></span><span id="stat">Aberto agora</span></div>
-    <div class="cta">
+    <p class="hora">Todos os dias e feriados, das 5h às 24h</p>
+    <div class="cta" hidden>
       <a class="btn b-wa" href="https://wa.me/5531973328583"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7a11 11 0 0 1-4.5-4c-.3-.5-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>Chamar no WhatsApp</a>
       <a class="btn b-red" href="https://www.google.com/maps/dir/?api=1&destination=-20.6030678,-43.9484674"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Como chegar</a>
       <a class="btn b-blue" href="https://waze.com/ul?ll=-20.6030678,-43.9484674&navigate=yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11l18-8-8 18-2-8z"/></svg>Rota no Waze</a>
     </div>
   </div>
   <div class="sidecol">
-  <p class="sub2">Combustível testado a cada carga, preço justo e banho para caminhoneiro.</p>
   <div class="scene">
     <img src="hero.jpg" alt="Posto Rota 383 ao pôr do sol, com a cobertura da bandeira ALE acesa" width="1080" height="1122">
     <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMax slice">
@@ -173,12 +182,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
   </div>
   </div>
 </div></section>
-<div class="band facts"><div class="wrap">
-  <div><b>5h às 24h</b><span>todos os dias e feriados</span></div>
-  <div><b>MGC-383 km 18</b><span>São Brás do Suaçuí, MG</span></div>
-  <div><b>Banho grátis</b><span>para caminhoneiro que abastece</span></div>
-  <div><b>Bandeira ALE</b><span>combustível testado a cada carga</span></div>
-</div></div>
+
 
 <style>
 .pay{display:flex;flex-wrap:wrap;gap:10px;margin:-12px 0 28px}
@@ -224,9 +228,8 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 <section class="band" id="precos"><div class="wrap">
   <div class="tag">Preços</div>
   <h2>Preço do litro hoje</h2>
-  <p class="lead">No Pix, no débito ou no dinheiro o preço é o mesmo, e é o menor. No cartão de crédito o valor é diferente por causa das taxas da operadora.</p>
+  <p class="lead">No Pix, no débito ou no dinheiro o preço é o mesmo, e é o menor.</p>
   <div class="pay" role="group" aria-label="Forma de pagamento"><button type="button" data-m="pix" aria-pressed="true">Pix</button><button type="button" data-m="debito" aria-pressed="false">Débito</button><button type="button" data-m="dinheiro" aria-pressed="false">Dinheiro</button><button type="button" data-m="credito" aria-pressed="false">Crédito</button></div>
-  <p class="pay-hint">Toque na forma de pagamento para ver o preço de todos os combustíveis.</p>
   <div class="ticker" id="promo" hidden role="marquee" aria-label="Avisos do posto"><div class="trk" id="trk"></div></div>
   <div class="flex" id="flex" aria-live="polite"></div>
   <div class="prices" id="prices"></div>
@@ -269,7 +272,7 @@ body.mapa-on .mapa{transform:none}body.mapa-on .mapa-bg{opacity:1;pointer-events
 <section class="band lub" id="lubrificantes"><div class="wrap">
   <div class="tag">Lubrificantes</div>
   <h2>Óleos e fluidos: ache o seu</h2>
-  <p class="lead">Digite a marca, a viscosidade ou para que serve, como <b>Mobil</b>, <b>5W30</b>, <b>moto</b> ou <b>radiador</b>, e veja o preço na hora.</p>
+  <p class="lead">Digite a marca ou a viscosidade, como <b>Mobil</b> ou <b>5W30</b>, e veja o preço.</p>
   <div class="lfotos" id="lfotos" aria-label="Fotos de lubrificantes vendidos no posto"><div class="ltrk" id="ltrk">
     <figure><img src="lub-lubrax.jpg" alt="Dois frascos de 1 litro de Lubrax 15W-40 para motores a diesel: Extra Turbo e Top Turbo" loading="lazy"><figcaption>Lubrax 15W-40 · Diesel</figcaption></figure>
     <figure><img src="lub-elaion-ypf.jpg" alt="Três frascos YPF Elaion: F50J 5W-30, F50 5W-40 e F30 15W-40" loading="lazy"><figcaption>YPF Elaion</figcaption></figure>
@@ -431,7 +434,7 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
 <section class="band qual" id="qualidade"><div class="wrap">
   <div class="tag">Qualidade</div>
   <h2>Testamos cada carga antes de descarregar</h2>
-  <p class="lead">Seguimos a Cartilha do Posto Revendedor da ANP. Se o combustível estiver fora da especificação, ele é recusado e volta com o caminhão.</p>
+  <p class="lead">Combustível fora da norma da ANP é recusado e volta com o caminhão.</p>
   <div class="qgrid">
     <div class="proveta">
       <svg viewBox="0 0 300 380" aria-label="Proveta com gasolina em cima e água com etanol embaixo">
@@ -455,22 +458,22 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
     <div>
       <h3>Teste da proveta: teor de etanol na gasolina</h3>
       <ol class="steps">
-        <li><span>Colocamos <b>50 mL de gasolina</b> numa proveta de 100 mL, limpa e seca.</span></li>
-        <li><span>Completamos até <b>100 mL com água e sal</b> (solução de cloreto de sódio a 10%).</span></li>
-        <li><span>Tampamos e <b>invertemos a proveta 10 vezes</b>, sem agitar com força. O etanol passa da gasolina para a água.</span></li>
-        <li><span>Deixamos <b>em repouso por 10 minutos</b> numa superfície nivelada, até as camadas se separarem.</span></li>
-        <li><span>Medimos <b>quanto a camada de baixo cresceu</b> acima de 50 mL e calculamos o percentual de etanol.</span></li>
+        <li><span><b>50 mL de gasolina</b> na proveta de 100 mL.</span></li>
+        <li><span>Completa com <b>água e sal</b> até 100 mL.</span></li>
+        <li><span><b>Inverte a proveta 10 vezes.</b></span></li>
+        <li><span><b>Repouso de 10 minutos.</b></span></li>
+        <li><span>Mede <b>quanto a camada de baixo subiu</b>.</span></li>
       </ol>
-      <div class="formula">Teor de etanol: <code>V = (A × 2) + 1</code><span>A é o aumento da camada de água. A lei exige <b style="color:#fff">32% de etanol anidro</b> na gasolina comum (E32, em vigor desde 1º de agosto de 2026), com tolerância de 1 ponto: de 31% a 33%.</span></div>
+      <div class="formula">Teor de etanol: <code>V = (A × 2) + 1</code><span>A = quanto a água subiu. A lei pede <b style="color:#fff">32% de etanol</b> (E32), aceito de 31% a 33%.</span></div>
     </div>
   </div>
   <div class="specs" id="specs"></div>
   <div class="rights">
-    <div><h3>Pode pedir o teste</h3><p>Todo cliente tem direito de pedir a análise da gasolina, do etanol e do diesel na hora. Os equipamentos ficam no posto.</p></div>
-    <div><h3>Amostra-testemunha</h3><p>Guardamos uma amostra lacrada de cada recebimento, assinada pelo posto e pelo motorista da distribuidora.</p></div>
-    <div><h3>Ouvidoria da ANP</h3><p>Reclamações não resolvidas pelo posto podem ir para a ANP: ligação gratuita 0800 970 0267.</p></div>
+    <div><h3>Pode pedir o teste</h3><p>Na hora, para qualquer combustível.</p></div>
+    <div><h3>Amostra-testemunha</h3><p>Amostra lacrada de cada carga recebida.</p></div>
+    <div><h3>Ouvidoria da ANP</h3><p>Ligação gratuita: 0800 970 0267.</p></div>
   </div>
-  <div class="soon"><b style="color:#fff">Em breve:</b> resultados das análises de cada recebimento, com data, e os boletins de conformidade das distribuidoras.</div>
+  <div class="soon"><b style="color:#fff">Em breve:</b> resultados das análises de cada carga.</div>
 </div></section>
 
 <style>
@@ -494,13 +497,13 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
   <h2>Tudo para seguir viagem</h2>
   <p class="lead">Além do abastecimento, o que você encontra no posto.</p>
   <div class="svc">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/><rect x="6" y="6" width="6" height="4"/></svg><h3>Combustíveis</h3><p>Gasolina comum, gasolina aditivada Energy, etanol, diesel S10 e diesel S500.</p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10v4l2 3v11H5V10l2-3z"/><path d="M9 14h6"/></svg><h3>Arla 32 e lubrificantes</h3><p>Arla 32 para veículos a diesel e lubrificantes para o seu motor. <a href="#lubrificantes">Ver preços</a></p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg><h3>Calibragem</h3><p>Calibre os pneus antes de pegar a estrada.</p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h4v3H6zM8 7v4M4 11h14v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/></svg><h3>Banheiros</h3><p>Banheiros à disposição dos clientes.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3"/><rect x="6" y="6" width="6" height="4"/></svg><h3>Combustíveis</h3><p>Gasolina comum e Energy, etanol, diesel S10 e S500.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10v4l2 3v11H5V10l2-3z"/><path d="M9 14h6"/></svg><h3>Arla 32 e lubrificantes</h3><p>Para carro, moto e diesel. <a href="#lubrificantes">Ver preços</a></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg><h3>Calibragem</h3><p>Calibre antes de viajar.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4h4v3H6zM8 7v4M4 11h14v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/></svg><h3>Banheiros</h3><p>Para os clientes.</p></div>
   </div>
   <div class="bath">
-    <div class="t"><h3>Banho para caminhoneiros</h3><p>Motorista de carreta ou caminhão que abastece no posto ganha uma ficha para liberar o banho.</p></div>
+    <div class="t"><h3>Banho para caminhoneiros</h3><p>Abasteceu no posto, ganhou a ficha do banho.</p></div>
     <div class="r"><div><strong>Grátis</strong>abastecendo no posto</div><div><strong>R$ 10,00</strong>sem abastecer</div></div>
   </div>
 </div></section>
@@ -549,7 +552,7 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
   <div>
     <div class="tag">Calculadora</div>
     <h2>Faça a sua conta</h2>
-    <p class="lead">Quanto dá o tanque cheio, quantos litros cabem no seu dinheiro, a divisão da conta com o colega de viagem. Use à vontade, também pelo teclado do computador.</p>
+    <p class="lead">Tanque cheio, litros no seu dinheiro ou divisão da conta: faça aqui.</p>
   </div>
   <div class="calc" role="group" aria-label="Calculadora">
     <div class="tela" aria-live="polite"><div class="conta" id="cConta"></div><div class="res" id="cRes">0</div></div>
@@ -616,13 +619,15 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
 .tl figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .tl img{display:block;width:100%;height:auto}
 .hist .more{margin-top:32px;color:var(--mute);font-size:15px}
+.tl.curto li:nth-child(n+4){display:none}
+.hist .vertodas{margin-top:32px}
 @media(max-width:760px){.tl li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band hist" id="historia"><div class="wrap">
   <div class="tag">Nossa história</div>
   <h2>A construção do posto</h2>
-  <p class="lead">Do terreno de terra vermelha ao posto na MGC-383: os registros da obra, passo a passo.</p>
-  <ol class="tl">
+  <p class="lead">Do terreno de terra vermelha ao posto na MGC-383.</p>
+  <ol class="tl curto" id="tl">
     <li><div><time datetime="2019-04-01">1º de abril de 2019</time><h3>Últimos detalhes para a pista</h3><p>A armação de ferro do piso da pista está toda montada sob a cobertura, com as fôrmas e as guias no lugar. A equipe finaliza os últimos detalhes antes da concretagem.</p></div><figure><img width="600" height="571" src="2019-04-01-ultimos-detalhes-pista.jpg" alt="Armação de ferro do piso da pista de abastecimento montada sob a cobertura metálica, com trabalhador ajustando a estrutura, prédio do posto à direita e eucaliptos ao fundo" loading="lazy"></figure></li>
     <li><div><time datetime="2019-03-27">27 de março de 2019</time><h3>Preparando o piso da pista</h3><p>Debaixo da cobertura, as fôrmas de madeira e a base do piso da pista de abastecimento estão montadas, prontas para a concretagem. O prédio central já está levantado e o terreno em volta, nivelado.</p></div><figure><img width="720" height="337" src="2019-03-27-piso-da-pista.jpg" alt="Pista de abastecimento em obra sob a cobertura metálica, com fôrmas de madeira e base do piso montadas, prédio central de alvenaria ao fundo e eucaliptos no horizonte" loading="lazy"></figure></li>
     <li><div><time datetime="2019-03-12">12 de março de 2019</time><h3>Armação da laje sobre os tanques</h3><p>A malha de ferro da laje que cobre os tanques está montada, com as bocas de visita das câmaras já posicionadas, aguardando a concretagem. Ao fundo, o prédio e a cobertura metálica.</p></div><figure><img width="720" height="416" src="2019-03-12-laje-tanques.jpg" alt="Malha de ferro da laje sobre os tanques, com as bocas circulares das câmaras, e a cobertura metálica e o prédio do posto ao fundo" loading="lazy"></figure></li>
@@ -632,7 +637,8 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
     <li><div><time>2019 · data a confirmar</time><h3>Tanques instalados</h3><p>Os tanques de combustível são colocados na vala, antes de serem cobertos.</p></div><figure><img width="720" height="402" src="2019-tanques-instalados.jpg" alt="Três tanques de combustível azuis instalados na vala durante a obra do posto" loading="lazy"></figure></li>
     <li><div><time datetime="2019-01-16">16 de janeiro de 2019</time><h3>Canaletas de drenagem</h3><p>Início das obras das canaletas para a drenagem do terreno.</p></div><figure><img width="720" height="285" src="2019-01-16-canaletas-drenagem.jpg" alt="Vala aberta no terreno para as canaletas de drenagem" loading="lazy"></figure></li>
   </ol>
-  <p class="more">Mais fotos da obra em breve.</p>
+  <button class="btn b-line vertodas" type="button" id="tlBtn" aria-controls="tl" aria-expanded="false">Ver todas as fotos da obra (8)</button>
+  <script>{const t=document.getElementById('tl'),b=document.getElementById('tlBtn');b.addEventListener('click',()=>{const c=t.classList.toggle('curto');b.setAttribute('aria-expanded',String(!c));b.textContent=c?'Ver todas as fotos da obra (8)':'Mostrar menos';if(c)t.scrollIntoView({block:'start'});});}</script>
 </div></section>
 
 <style>
@@ -731,7 +737,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div>
     <span class="tag">Trabalhe conosco</span>
     <h2>Trabalhe conosco: cadastre aqui seu currículo</h2>
-    <p class="lead">Quer fazer parte da equipe do Posto Rota 383? Preencha os dados ao lado. Quando abrir uma vaga, entramos em contato.</p>
+    <p class="lead">Preencha os dados e entramos em contato quando abrir uma vaga.</p>
     <ul class="vagas"><li>Frentista</li><li>Caixa</li><li>Serviços gerais</li><li>Administração</li></ul>
     <p class="mailinfo">Ao tocar em Enviar, o seu e-mail abre com tudo preenchido para <b>selecao@postorota383.com.br</b>. Se quiser, anexe o currículo em PDF ou foto antes de mandar.</p>
   </div>
