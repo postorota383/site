@@ -503,6 +503,10 @@ html.trava{overflow:hidden}
   <h2>Destaques do posto</h2>
   <div class="car" id="car" aria-roledescription="carrossel" aria-label="Destaques do posto">
     <div class="cv" id="cv">
+      <button class="cc" type="button" id="cc-nf" data-abre="n-nf" aria-label="Comunicado: emissão de nota fiscal a partir de 14/12. Ver o aviso">
+        <span class="ci"><img src="aviso-nota-fiscal.jpg" alt="Comunicado do Posto Rota 383 sobre emissão de nota fiscal" loading="lazy" style="object-position:top"></span>
+        <span class="ct"><span class="ck">Comunicado</span><h3>Nota fiscal a cada abastecimento</h3><p>A partir de 14/12 não será mais possível reunir os abastecimentos do mês em uma única nota.</p><span class="cb">Ver o aviso</span></span>
+      </button>
       <button class="cc" type="button" data-abre="qualidade" aria-label="Análise dos combustíveis: ver tudo">
         <span class="ci"><img src="dest-tubos.jpg" alt="Tubos de ensaio coloridos num suporte de madeira" loading="lazy"><small class="cred">Foto: Vedrana Filipović / Unsplash</small></span>
         <span class="ct"><span class="ck">Qualidade</span><h3>Testamos cada carga antes de descarregar</h3><p>Teste da proveta, 32% de etanol (E32) e seus direitos na hora de abastecer.</p><span class="cb">Ver a análise completa</span></span>
@@ -524,6 +528,9 @@ html.trava{overflow:hidden}
         <span class="ct"><span class="ck">Curiosidade</span><h3>Confira o posto no app da ANP</h3><p>O app ANP com VC – Postos mostra se o posto é autorizado e o histórico de fiscalizações.</p><span class="cb">Saiba mais</span></span>
       </button>
     </div>
+    <script>/* Cartão do comunicado de nota fiscal: aparece no carrossel de 12/12/2026 a 10/02/2027 (para testar fora do prazo: ?aviso) */
+    (function(){var t=Date.now(),de=new Date("2026-12-12T00:00:00-03:00").getTime(),ate=new Date("2027-02-11T00:00:00-03:00").getTime();
+    if(!((t>=de&&t<ate)||/[?&]aviso\b/.test(location.search))){var c=document.getElementById("cc-nf");if(c)c.remove()}})();</script>
     <div class="prog" aria-hidden="true"><i id="cprog"></i></div>
     <div class="cnav"><button class="ar" type="button" id="cprev" aria-label="Anterior">‹</button><div class="dots" id="cdots"></div><button class="ar" type="button" id="cnext" aria-label="Próximo">›</button></div>
   </div>
@@ -774,6 +781,9 @@ ol.steps li::before{content:counter(s);width:38px;height:38px;border-radius:10px
     <li>Denuncie à <b>ANP</b>: ligação gratuita 0800 970 0267.</li>
   </ul>
   <p class="fonte">Atualizado em 08/12/2026. Fonte: <a href="https://www.infomoney.com.br/consumo/como-saber-se-o-combustivel-esta-adulterado-e-como-ser-ressarcido-confira/">InfoMoney, com informações da ANP</a></p>
+</div></section>
+<section class="band nota painel" id="n-nf" role="dialog" aria-modal="true" aria-label="Comunicado: emissão de nota fiscal" hidden><div class="pbar"><b>Comunicado</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
+  <img src="aviso-nota-fiscal.jpg" width="1080" height="1350" alt="Comunicado – Emissão de Nota Fiscal. A partir de 14/12, devido à adequação do nosso sistema às novas regras da Reforma Tributária (Ajuste SINIEF 29/2026), a nota fiscal será emitida a cada abastecimento. O que muda? Não será mais possível reunir os abastecimentos do mês em uma única nota fiscal. Para quem vale? A mudança se aplica a clientes com CPF e CNPJ. Contamos com a sua compreensão durante este período de adequação às novas normas. Atenciosamente, Posto Rota 383." style="width:100%;height:auto;display:block;border-radius:16px">
 </div></section>
 <section class="band nota painel" id="n-app" role="dialog" aria-modal="true" aria-label="Confira o posto no app da ANP" hidden><div class="pbar"><b>Curiosidade</b><button class="pfx" type="button" data-fecha aria-label="Fechar">×</button></div><div class="wrap">
   <div class="tag">Curiosidade</div>
@@ -1144,8 +1154,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   cards.forEach(c=>c.addEventListener("click",()=>abre(c.dataset.abre)));
   document.querySelectorAll("[data-fecha]").forEach(b=>b.onclick=fecha);
   addEventListener("keydown",e=>{if(e.key==="Escape")fecha()});
-  const PAIN=["qualidade","historia","n-e32","n-adult","n-app"];function porHash(){const h=location.hash.slice(1);if(PAIN.includes(h))abre(h)}
+  const PAIN=["n-nf","qualidade","historia","n-e32","n-adult","n-app"];function porHash(){const h=location.hash.slice(1);if(PAIN.includes(h))abre(h)}
   addEventListener("hashchange",porHash);porHash();
+  // Comunicado da nota fiscal: abre sozinho ao entrar no site por 30 dias, de 12/12/2026 a 10/01/2027 (para testar fora do prazo: ?aviso)
+  const agoraNF=Date.now();
+  if(!location.hash&&((agoraNF>=new Date("2026-12-12T00:00:00-03:00").getTime()&&agoraNF<new Date("2027-01-11T00:00:00-03:00").getTime())||/[?&]aviso\b/.test(location.search)))setTimeout(()=>abre("n-nf"),600);
 }
 </script>
 <div class="inst" id="inst" role="dialog" aria-label="Instalar o app do Posto Rota 383">
