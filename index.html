@@ -1186,6 +1186,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   addEventListener("appinstalled",some);
 })();
 </script>
+<!-- V.05/26 – Contador de acessos (GoatCounter). Só conta no domínio. O quadrinho só aparece no aparelho aberto pelo link secreto ?painel=jp383 (para tirar: ?painel=sair). -->
+<style>#gcPainel{position:fixed;right:10px;bottom:10px;z-index:99999;background:#0610B4;color:#fff;font:600 13px/1.35 -apple-system,BlinkMacSystemFont,sans-serif;padding:9px 12px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.35);border-left:5px solid #E3001B;max-width:220px}#gcPainel b{font-size:18px}#gcPainel a{color:#fff;font-weight:400;font-size:11px}#gcPainel button{position:absolute;top:2px;right:5px;background:none;border:0;color:#fff;font-size:15px;cursor:pointer}</style>
+<script>
+(function(){
+  var GC="https://postorota383.goatcounter.com", q=new URLSearchParams(location.search), p=q.get("painel");
+  try{
+    if(p==="jp383"){localStorage.setItem("rota383-painel","1");localStorage.setItem("skipgc","t")}
+    if(p==="sair"){localStorage.removeItem("rota383-painel");localStorage.removeItem("skipgc")}
+    if(p!==null){q.delete("painel");history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:"")+location.hash)}
+  }catch(e){}
+  var dono=false;try{dono=localStorage.getItem("rota383-painel")==="1"}catch(e){}
+  // Conta a visita só no endereço oficial (não conta a versão de teste no Claude nem as visitas do dono).
+  if(/(^|\.)postorota383\.com\.br$/.test(location.hostname)&&!dono){
+    var sc=document.createElement("script");sc.async=true;sc.src="https://gc.zgo.at/count.js";sc.setAttribute("data-goatcounter",GC+"/count");document.body.appendChild(sc);
+  }
+  if(!dono)return;
+  var d=document.createElement("div");d.id="gcPainel";d.innerHTML='<button type="button" aria-label="Esconder">×</button>Acessos ao site<br>Hoje: <b id="gcHoje">…</b> · Total: <b id="gcTot">…</b><br><a href="'+GC+'" target="_blank" rel="noopener">abrir painel completo</a>';
+  document.body.appendChild(d);d.querySelector("button").onclick=function(){d.remove()};
+  function n(id,url){fetch(url,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){document.getElementById(id).textContent=j.count||"0"}).catch(function(){document.getElementById(id).textContent="–"})}
+  var h=new Date(),hoje=h.getFullYear()+"-"+("0"+(h.getMonth()+1)).slice(-2)+"-"+("0"+h.getDate()).slice(-2);
+  n("gcTot",GC+"/counter/TOTAL.json");n("gcHoje",GC+"/counter/TOTAL.json?start="+hoje+"&end="+hoje);
+})();
+</script>
 </body></html>
 
 </body></html>
